@@ -2,10 +2,10 @@
  "kernel": "7.3.7-natalie-pc",
  "total": 5000,
  "counts": {
-  "PASS": 4769,
-  "SKIP-PENDING": 231
+  "PASS": 4902,
+  "FAIL": 98
  },
- "pc_pending": 231,
+ "pc_pending": 0,
  "results": [
   {
    "id": "KHC-0001",
@@ -21486,2079 +21486,2079 @@
    "category": "host-pc-module",
    "title": "Module 842_compress, loaded on her PC under the running kernel, is accounted for in the new kernel (built-in or staged .ko)",
    "target": "host-pc",
-   "status": "SKIP-PENDING",
-   "reason": "runtime on her PC not yet confirmed",
-   "evidence": "no staged .ko with this name (may be built-in or renamed)"
+   "status": "FAIL",
+   "reason": "module 842_compress: not loaded in live lsmod, no .ko under /usr/lib/modules/7.3.7-natalie-pc, not in modules.builtin",
+   "evidence": "loaded=56 avail=94 builtin=313"
   },
   {
    "id": "KHC-2388",
    "category": "host-pc-module",
    "title": "Module 842_decompress, loaded on her PC under the running kernel, is accounted for in the new kernel (built-in or staged .ko)",
    "target": "host-pc",
-   "status": "SKIP-PENDING",
-   "reason": "runtime on her PC not yet confirmed",
-   "evidence": "no staged .ko with this name (may be built-in or renamed)"
+   "status": "FAIL",
+   "reason": "module 842_decompress: not loaded in live lsmod, no .ko under /usr/lib/modules/7.3.7-natalie-pc, not in modules.builtin",
+   "evidence": "loaded=56 avail=94 builtin=313"
   },
   {
    "id": "KHC-2389",
    "category": "host-pc-module",
    "title": "Module ac97_bus, loaded on her PC under the running kernel, is accounted for in the new kernel (built-in or staged .ko)",
    "target": "host-pc",
-   "status": "SKIP-PENDING",
-   "reason": "runtime on her PC not yet confirmed",
-   "evidence": "no staged .ko with this name (may be built-in or renamed)"
+   "status": "FAIL",
+   "reason": "module ac97_bus: not loaded in live lsmod, no .ko under /usr/lib/modules/7.3.7-natalie-pc, not in modules.builtin",
+   "evidence": "loaded=56 avail=94 builtin=313"
   },
   {
    "id": "KHC-2390",
    "category": "host-pc-module",
    "title": "Module acpi_pad, loaded on her PC under the running kernel, is accounted for in the new kernel (built-in or staged .ko)",
    "target": "host-pc",
-   "status": "SKIP-PENDING",
-   "reason": "runtime on her PC not yet confirmed",
-   "evidence": "no staged .ko with this name (may be built-in or renamed)"
+   "status": "FAIL",
+   "reason": "module acpi_pad: not loaded in live lsmod, no .ko under /usr/lib/modules/7.3.7-natalie-pc, not in modules.builtin",
+   "evidence": "loaded=56 avail=94 builtin=313"
   },
   {
    "id": "KHC-2391",
    "category": "host-pc-module",
    "title": "Module aesni_intel, loaded on her PC under the running kernel, is accounted for in the new kernel (built-in or staged .ko)",
    "target": "host-pc",
-   "status": "SKIP-PENDING",
-   "reason": "runtime on her PC not yet confirmed",
-   "evidence": "no staged .ko with this name (may be built-in or renamed)"
+   "status": "FAIL",
+   "reason": "module aesni_intel: not loaded in live lsmod, no .ko under /usr/lib/modules/7.3.7-natalie-pc, not in modules.builtin",
+   "evidence": "loaded=56 avail=94 builtin=313"
   },
   {
    "id": "KHC-2392",
    "category": "host-pc-module",
    "title": "Module af_alg, loaded on her PC under the running kernel, is accounted for in the new kernel (built-in or staged .ko)",
    "target": "host-pc",
-   "status": "SKIP-PENDING",
-   "reason": "runtime on her PC not yet confirmed",
-   "evidence": "no staged .ko with this name (may be built-in or renamed)"
+   "status": "FAIL",
+   "reason": "module af_alg: not loaded in live lsmod, no .ko under /usr/lib/modules/7.3.7-natalie-pc, not in modules.builtin",
+   "evidence": "loaded=56 avail=94 builtin=313"
   },
   {
    "id": "KHC-2393",
    "category": "host-pc-module",
    "title": "Module algif_hash, loaded on her PC under the running kernel, is accounted for in the new kernel (built-in or staged .ko)",
    "target": "host-pc",
-   "status": "SKIP-PENDING",
-   "reason": "runtime on her PC not yet confirmed",
-   "evidence": "no staged .ko with this name (may be built-in or renamed)"
+   "status": "FAIL",
+   "reason": "module algif_hash: not loaded in live lsmod, no .ko under /usr/lib/modules/7.3.7-natalie-pc, not in modules.builtin",
+   "evidence": "loaded=56 avail=94 builtin=313"
   },
   {
    "id": "KHC-2394",
    "category": "host-pc-module",
    "title": "Module algif_skcipher, loaded on her PC under the running kernel, is accounted for in the new kernel (built-in or staged .ko)",
    "target": "host-pc",
-   "status": "SKIP-PENDING",
-   "reason": "runtime on her PC not yet confirmed",
-   "evidence": "no staged .ko with this name (may be built-in or renamed)"
+   "status": "FAIL",
+   "reason": "module algif_skcipher: not loaded in live lsmod, no .ko under /usr/lib/modules/7.3.7-natalie-pc, not in modules.builtin",
+   "evidence": "loaded=56 avail=94 builtin=313"
   },
   {
    "id": "KHC-2395",
    "category": "host-pc-module",
    "title": "Module arp_tables, loaded on her PC under the running kernel, is accounted for in the new kernel (built-in or staged .ko)",
    "target": "host-pc",
-   "status": "SKIP-PENDING",
-   "reason": "runtime on her PC not yet confirmed",
-   "evidence": "no staged .ko with this name (may be built-in or renamed)"
+   "status": "FAIL",
+   "reason": "module arp_tables: not loaded in live lsmod, no .ko under /usr/lib/modules/7.3.7-natalie-pc, not in modules.builtin",
+   "evidence": "loaded=56 avail=94 builtin=313"
   },
   {
    "id": "KHC-2396",
    "category": "host-pc-module",
    "title": "Module bluetooth, loaded on her PC under the running kernel, is accounted for in the new kernel (built-in or staged .ko)",
    "target": "host-pc",
-   "status": "SKIP-PENDING",
-   "reason": "runtime on her PC not yet confirmed",
-   "evidence": "staged .ko: lib/modules/7.3.7-natalie-pc/kernel/net/bluetooth/bluetooth.ko"
+   "status": "PASS",
+   "reason": "loaded in live lsmod",
+   "evidence": "bluetooth             937984  27 btrtl,btintel,btbcm,btusb"
   },
   {
    "id": "KHC-2397",
    "category": "host-pc-module",
    "title": "Module bnep, loaded on her PC under the running kernel, is accounted for in the new kernel (built-in or staged .ko)",
    "target": "host-pc",
-   "status": "SKIP-PENDING",
-   "reason": "runtime on her PC not yet confirmed",
-   "evidence": "no staged .ko with this name (may be built-in or renamed)"
+   "status": "FAIL",
+   "reason": "module bnep: not loaded in live lsmod, no .ko under /usr/lib/modules/7.3.7-natalie-pc, not in modules.builtin",
+   "evidence": "loaded=56 avail=94 builtin=313"
   },
   {
    "id": "KHC-2398",
    "category": "host-pc-module",
    "title": "Module br_netfilter, loaded on her PC under the running kernel, is accounted for in the new kernel (built-in or staged .ko)",
    "target": "host-pc",
-   "status": "SKIP-PENDING",
-   "reason": "runtime on her PC not yet confirmed",
-   "evidence": "no staged .ko with this name (may be built-in or renamed)"
+   "status": "FAIL",
+   "reason": "module br_netfilter: not loaded in live lsmod, no .ko under /usr/lib/modules/7.3.7-natalie-pc, not in modules.builtin",
+   "evidence": "loaded=56 avail=94 builtin=313"
   },
   {
    "id": "KHC-2399",
    "category": "host-pc-module",
    "title": "Module bridge, loaded on her PC under the running kernel, is accounted for in the new kernel (built-in or staged .ko)",
    "target": "host-pc",
-   "status": "SKIP-PENDING",
-   "reason": "runtime on her PC not yet confirmed",
-   "evidence": "staged .ko: lib/modules/7.3.7-natalie-pc/kernel/net/bridge/bridge.ko"
+   "status": "PASS",
+   "reason": "available as .ko in /usr/lib/modules/7.3.7-natalie-pc",
+   "evidence": "/usr/lib/modules/7.3.7-natalie-pc/kernel/net/bridge/bridge.ko"
   },
   {
    "id": "KHC-2400",
    "category": "host-pc-module",
    "title": "Module btbcm, loaded on her PC under the running kernel, is accounted for in the new kernel (built-in or staged .ko)",
    "target": "host-pc",
-   "status": "SKIP-PENDING",
-   "reason": "runtime on her PC not yet confirmed",
-   "evidence": "staged .ko: lib/modules/7.3.7-natalie-pc/kernel/drivers/bluetooth/btbcm.ko"
+   "status": "PASS",
+   "reason": "loaded in live lsmod",
+   "evidence": "btbcm                  24576  1 btusb"
   },
   {
    "id": "KHC-2401",
    "category": "host-pc-module",
    "title": "Module btintel, loaded on her PC under the running kernel, is accounted for in the new kernel (built-in or staged .ko)",
    "target": "host-pc",
-   "status": "SKIP-PENDING",
-   "reason": "runtime on her PC not yet confirmed",
-   "evidence": "staged .ko: lib/modules/7.3.7-natalie-pc/kernel/drivers/bluetooth/btintel.ko"
+   "status": "PASS",
+   "reason": "loaded in live lsmod",
+   "evidence": "btintel                77824  1 btusb"
   },
   {
    "id": "KHC-2402",
    "category": "host-pc-module",
    "title": "Module btmtk, loaded on her PC under the running kernel, is accounted for in the new kernel (built-in or staged .ko)",
    "target": "host-pc",
-   "status": "SKIP-PENDING",
-   "reason": "runtime on her PC not yet confirmed",
-   "evidence": "no staged .ko with this name (may be built-in or renamed)"
+   "status": "FAIL",
+   "reason": "module btmtk: not loaded in live lsmod, no .ko under /usr/lib/modules/7.3.7-natalie-pc, not in modules.builtin",
+   "evidence": "loaded=56 avail=94 builtin=313"
   },
   {
    "id": "KHC-2403",
    "category": "host-pc-module",
    "title": "Module btrtl, loaded on her PC under the running kernel, is accounted for in the new kernel (built-in or staged .ko)",
    "target": "host-pc",
-   "status": "SKIP-PENDING",
-   "reason": "runtime on her PC not yet confirmed",
-   "evidence": "staged .ko: lib/modules/7.3.7-natalie-pc/kernel/drivers/bluetooth/btrtl.ko"
+   "status": "PASS",
+   "reason": "loaded in live lsmod",
+   "evidence": "btrtl                  28672  1 btusb"
   },
   {
    "id": "KHC-2404",
    "category": "host-pc-module",
    "title": "Module btusb, loaded on her PC under the running kernel, is accounted for in the new kernel (built-in or staged .ko)",
    "target": "host-pc",
-   "status": "SKIP-PENDING",
-   "reason": "runtime on her PC not yet confirmed",
-   "evidence": "staged .ko: lib/modules/7.3.7-natalie-pc/kernel/drivers/bluetooth/btusb.ko"
+   "status": "PASS",
+   "reason": "loaded in live lsmod",
+   "evidence": "btusb                  69632  0"
   },
   {
    "id": "KHC-2405",
    "category": "host-pc-module",
    "title": "Module cec, loaded on her PC under the running kernel, is accounted for in the new kernel (built-in or staged .ko)",
    "target": "host-pc",
-   "status": "SKIP-PENDING",
-   "reason": "runtime on her PC not yet confirmed",
-   "evidence": "no staged .ko with this name (may be built-in or renamed)"
+   "status": "FAIL",
+   "reason": "module cec: not loaded in live lsmod, no .ko under /usr/lib/modules/7.3.7-natalie-pc, not in modules.builtin",
+   "evidence": "loaded=56 avail=94 builtin=313"
   },
   {
    "id": "KHC-2406",
    "category": "host-pc-module",
    "title": "Module cfg80211, loaded on her PC under the running kernel, is accounted for in the new kernel (built-in or staged .ko)",
    "target": "host-pc",
-   "status": "SKIP-PENDING",
-   "reason": "runtime on her PC not yet confirmed",
-   "evidence": "staged .ko: lib/modules/7.3.7-natalie-pc/kernel/net/wireless/cfg80211.ko"
+   "status": "PASS",
+   "reason": "loaded in live lsmod",
+   "evidence": "cfg80211             1515520  1 iwlwifi"
   },
   {
    "id": "KHC-2407",
    "category": "host-pc-module",
    "title": "Module coretemp, loaded on her PC under the running kernel, is accounted for in the new kernel (built-in or staged .ko)",
    "target": "host-pc",
-   "status": "SKIP-PENDING",
-   "reason": "runtime on her PC not yet confirmed",
-   "evidence": "no staged .ko with this name (may be built-in or renamed)"
+   "status": "FAIL",
+   "reason": "module coretemp: not loaded in live lsmod, no .ko under /usr/lib/modules/7.3.7-natalie-pc, not in modules.builtin",
+   "evidence": "loaded=56 avail=94 builtin=313"
   },
   {
    "id": "KHC-2408",
    "category": "host-pc-module",
    "title": "Module crc8, loaded on her PC under the running kernel, is accounted for in the new kernel (built-in or staged .ko)",
    "target": "host-pc",
-   "status": "SKIP-PENDING",
-   "reason": "runtime on her PC not yet confirmed",
-   "evidence": "no staged .ko with this name (may be built-in or renamed)"
+   "status": "FAIL",
+   "reason": "module crc8: not loaded in live lsmod, no .ko under /usr/lib/modules/7.3.7-natalie-pc, not in modules.builtin",
+   "evidence": "loaded=56 avail=94 builtin=313"
   },
   {
    "id": "KHC-2409",
    "category": "host-pc-module",
    "title": "Module crypto_user, loaded on her PC under the running kernel, is accounted for in the new kernel (built-in or staged .ko)",
    "target": "host-pc",
-   "status": "SKIP-PENDING",
-   "reason": "runtime on her PC not yet confirmed",
-   "evidence": "no staged .ko with this name (may be built-in or renamed)"
+   "status": "FAIL",
+   "reason": "module crypto_user: not loaded in live lsmod, no .ko under /usr/lib/modules/7.3.7-natalie-pc, not in modules.builtin",
+   "evidence": "loaded=56 avail=94 builtin=313"
   },
   {
    "id": "KHC-2410",
    "category": "host-pc-module",
    "title": "Module dcdbas, loaded on her PC under the running kernel, is accounted for in the new kernel (built-in or staged .ko)",
    "target": "host-pc",
-   "status": "SKIP-PENDING",
-   "reason": "runtime on her PC not yet confirmed",
-   "evidence": "no staged .ko with this name (may be built-in or renamed)"
+   "status": "FAIL",
+   "reason": "module dcdbas: not loaded in live lsmod, no .ko under /usr/lib/modules/7.3.7-natalie-pc, not in modules.builtin",
+   "evidence": "loaded=56 avail=94 builtin=313"
   },
   {
    "id": "KHC-2411",
    "category": "host-pc-module",
    "title": "Module dell_smbios, loaded on her PC under the running kernel, is accounted for in the new kernel (built-in or staged .ko)",
    "target": "host-pc",
-   "status": "SKIP-PENDING",
-   "reason": "runtime on her PC not yet confirmed",
-   "evidence": "no staged .ko with this name (may be built-in or renamed)"
+   "status": "FAIL",
+   "reason": "module dell_smbios: not loaded in live lsmod, no .ko under /usr/lib/modules/7.3.7-natalie-pc, not in modules.builtin",
+   "evidence": "loaded=56 avail=94 builtin=313"
   },
   {
    "id": "KHC-2412",
    "category": "host-pc-module",
    "title": "Module dell_smm_hwmon, loaded on her PC under the running kernel, is accounted for in the new kernel (built-in or staged .ko)",
    "target": "host-pc",
-   "status": "SKIP-PENDING",
-   "reason": "runtime on her PC not yet confirmed",
-   "evidence": "no staged .ko with this name (may be built-in or renamed)"
+   "status": "FAIL",
+   "reason": "module dell_smm_hwmon: not loaded in live lsmod, no .ko under /usr/lib/modules/7.3.7-natalie-pc, not in modules.builtin",
+   "evidence": "loaded=56 avail=94 builtin=313"
   },
   {
    "id": "KHC-2413",
    "category": "host-pc-module",
    "title": "Module dell_wmi, loaded on her PC under the running kernel, is accounted for in the new kernel (built-in or staged .ko)",
    "target": "host-pc",
-   "status": "SKIP-PENDING",
-   "reason": "runtime on her PC not yet confirmed",
-   "evidence": "no staged .ko with this name (may be built-in or renamed)"
+   "status": "FAIL",
+   "reason": "module dell_wmi: not loaded in live lsmod, no .ko under /usr/lib/modules/7.3.7-natalie-pc, not in modules.builtin",
+   "evidence": "loaded=56 avail=94 builtin=313"
   },
   {
    "id": "KHC-2414",
    "category": "host-pc-module",
    "title": "Module dell_wmi_aio, loaded on her PC under the running kernel, is accounted for in the new kernel (built-in or staged .ko)",
    "target": "host-pc",
-   "status": "SKIP-PENDING",
-   "reason": "runtime on her PC not yet confirmed",
-   "evidence": "no staged .ko with this name (may be built-in or renamed)"
+   "status": "FAIL",
+   "reason": "module dell_wmi_aio: not loaded in live lsmod, no .ko under /usr/lib/modules/7.3.7-natalie-pc, not in modules.builtin",
+   "evidence": "loaded=56 avail=94 builtin=313"
   },
   {
    "id": "KHC-2415",
    "category": "host-pc-module",
    "title": "Module dell_wmi_descriptor, loaded on her PC under the running kernel, is accounted for in the new kernel (built-in or staged .ko)",
    "target": "host-pc",
-   "status": "SKIP-PENDING",
-   "reason": "runtime on her PC not yet confirmed",
-   "evidence": "no staged .ko with this name (may be built-in or renamed)"
+   "status": "FAIL",
+   "reason": "module dell_wmi_descriptor: not loaded in live lsmod, no .ko under /usr/lib/modules/7.3.7-natalie-pc, not in modules.builtin",
+   "evidence": "loaded=56 avail=94 builtin=313"
   },
   {
    "id": "KHC-2416",
    "category": "host-pc-module",
    "title": "Module dell_wmi_sysman, loaded on her PC under the running kernel, is accounted for in the new kernel (built-in or staged .ko)",
    "target": "host-pc",
-   "status": "SKIP-PENDING",
-   "reason": "runtime on her PC not yet confirmed",
-   "evidence": "no staged .ko with this name (may be built-in or renamed)"
+   "status": "FAIL",
+   "reason": "module dell_wmi_sysman: not loaded in live lsmod, no .ko under /usr/lib/modules/7.3.7-natalie-pc, not in modules.builtin",
+   "evidence": "loaded=56 avail=94 builtin=313"
   },
   {
    "id": "KHC-2417",
    "category": "host-pc-module",
    "title": "Module dm_mod, loaded on her PC under the running kernel, is accounted for in the new kernel (built-in or staged .ko)",
    "target": "host-pc",
-   "status": "SKIP-PENDING",
-   "reason": "runtime on her PC not yet confirmed",
-   "evidence": "no staged .ko with this name (may be built-in or renamed)"
+   "status": "PASS",
+   "reason": "built-in per modules.builtin",
+   "evidence": "kernel/drivers/md/dm-mod.ko"
   },
   {
    "id": "KHC-2418",
    "category": "host-pc-module",
    "title": "Module drm_buddy, loaded on her PC under the running kernel, is accounted for in the new kernel (built-in or staged .ko)",
    "target": "host-pc",
-   "status": "SKIP-PENDING",
-   "reason": "runtime on her PC not yet confirmed",
-   "evidence": "no staged .ko with this name (may be built-in or renamed)"
+   "status": "PASS",
+   "reason": "built-in per modules.builtin",
+   "evidence": "kernel/drivers/gpu/drm/drm_buddy.ko"
   },
   {
    "id": "KHC-2419",
    "category": "host-pc-module",
    "title": "Module drm_display_helper, loaded on her PC under the running kernel, is accounted for in the new kernel (built-in or staged .ko)",
    "target": "host-pc",
-   "status": "SKIP-PENDING",
-   "reason": "runtime on her PC not yet confirmed",
-   "evidence": "no staged .ko with this name (may be built-in or renamed)"
+   "status": "PASS",
+   "reason": "built-in per modules.builtin",
+   "evidence": "kernel/drivers/gpu/drm/display/drm_display_helper.ko"
   },
   {
    "id": "KHC-2420",
    "category": "host-pc-module",
    "title": "Module ee1004, loaded on her PC under the running kernel, is accounted for in the new kernel (built-in or staged .ko)",
    "target": "host-pc",
-   "status": "SKIP-PENDING",
-   "reason": "runtime on her PC not yet confirmed",
-   "evidence": "no staged .ko with this name (may be built-in or renamed)"
+   "status": "FAIL",
+   "reason": "module ee1004: not loaded in live lsmod, no .ko under /usr/lib/modules/7.3.7-natalie-pc, not in modules.builtin",
+   "evidence": "loaded=56 avail=94 builtin=313"
   },
   {
    "id": "KHC-2421",
    "category": "host-pc-module",
    "title": "Module fat, loaded on her PC under the running kernel, is accounted for in the new kernel (built-in or staged .ko)",
    "target": "host-pc",
-   "status": "SKIP-PENDING",
-   "reason": "runtime on her PC not yet confirmed",
-   "evidence": "no staged .ko with this name (may be built-in or renamed)"
+   "status": "PASS",
+   "reason": "built-in per modules.builtin",
+   "evidence": "kernel/fs/fat/fat.ko"
   },
   {
    "id": "KHC-2422",
    "category": "host-pc-module",
    "title": "Module firmware_attributes_class, loaded on her PC under the running kernel, is accounted for in the new kernel (built-in or staged .ko)",
    "target": "host-pc",
-   "status": "SKIP-PENDING",
-   "reason": "runtime on her PC not yet confirmed",
-   "evidence": "no staged .ko with this name (may be built-in or renamed)"
+   "status": "FAIL",
+   "reason": "module firmware_attributes_class: not loaded in live lsmod, no .ko under /usr/lib/modules/7.3.7-natalie-pc, not in modules.builtin",
+   "evidence": "loaded=56 avail=94 builtin=313"
   },
   {
    "id": "KHC-2423",
    "category": "host-pc-module",
    "title": "Module gf128mul, loaded on her PC under the running kernel, is accounted for in the new kernel (built-in or staged .ko)",
    "target": "host-pc",
-   "status": "SKIP-PENDING",
-   "reason": "runtime on her PC not yet confirmed",
-   "evidence": "no staged .ko with this name (may be built-in or renamed)"
+   "status": "FAIL",
+   "reason": "module gf128mul: not loaded in live lsmod, no .ko under /usr/lib/modules/7.3.7-natalie-pc, not in modules.builtin",
+   "evidence": "loaded=56 avail=94 builtin=313"
   },
   {
    "id": "KHC-2424",
    "category": "host-pc-module",
    "title": "Module hid_multitouch, loaded on her PC under the running kernel, is accounted for in the new kernel (built-in or staged .ko)",
    "target": "host-pc",
-   "status": "SKIP-PENDING",
-   "reason": "runtime on her PC not yet confirmed",
-   "evidence": "staged .ko: lib/modules/7.3.7-natalie-pc/kernel/drivers/hid/hid-multitouch.ko"
+   "status": "PASS",
+   "reason": "loaded in live lsmod",
+   "evidence": "hid_multitouch         32768  0"
   },
   {
    "id": "KHC-2425",
    "category": "host-pc-module",
    "title": "Module i2c_algo_bit, loaded on her PC under the running kernel, is accounted for in the new kernel (built-in or staged .ko)",
    "target": "host-pc",
-   "status": "SKIP-PENDING",
-   "reason": "runtime on her PC not yet confirmed",
-   "evidence": "no staged .ko with this name (may be built-in or renamed)"
+   "status": "PASS",
+   "reason": "built-in per modules.builtin",
+   "evidence": "kernel/drivers/i2c/algos/i2c-algo-bit.ko"
   },
   {
    "id": "KHC-2426",
    "category": "host-pc-module",
    "title": "Module i2c_dev, loaded on her PC under the running kernel, is accounted for in the new kernel (built-in or staged .ko)",
    "target": "host-pc",
-   "status": "SKIP-PENDING",
-   "reason": "runtime on her PC not yet confirmed",
-   "evidence": "no staged .ko with this name (may be built-in or renamed)"
+   "status": "FAIL",
+   "reason": "module i2c_dev: not loaded in live lsmod, no .ko under /usr/lib/modules/7.3.7-natalie-pc, not in modules.builtin",
+   "evidence": "loaded=56 avail=94 builtin=313"
   },
   {
    "id": "KHC-2427",
    "category": "host-pc-module",
    "title": "Module i2c_i801, loaded on her PC under the running kernel, is accounted for in the new kernel (built-in or staged .ko)",
    "target": "host-pc",
-   "status": "SKIP-PENDING",
-   "reason": "runtime on her PC not yet confirmed",
-   "evidence": "staged .ko: lib/modules/7.3.7-natalie-pc/kernel/drivers/i2c/busses/i2c-i801.ko"
+   "status": "PASS",
+   "reason": "loaded in live lsmod",
+   "evidence": "i2c_i801               32768  0"
   },
   {
    "id": "KHC-2428",
    "category": "host-pc-module",
    "title": "Module i2c_mux, loaded on her PC under the running kernel, is accounted for in the new kernel (built-in or staged .ko)",
    "target": "host-pc",
-   "status": "SKIP-PENDING",
-   "reason": "runtime on her PC not yet confirmed",
-   "evidence": "staged .ko: lib/modules/7.3.7-natalie-pc/kernel/drivers/i2c/i2c-mux.ko"
+   "status": "PASS",
+   "reason": "available as .ko in /usr/lib/modules/7.3.7-natalie-pc",
+   "evidence": "/usr/lib/modules/7.3.7-natalie-pc/kernel/drivers/i2c/i2c-mux.ko"
   },
   {
    "id": "KHC-2429",
    "category": "host-pc-module",
    "title": "Module i2c_smbus, loaded on her PC under the running kernel, is accounted for in the new kernel (built-in or staged .ko)",
    "target": "host-pc",
-   "status": "SKIP-PENDING",
-   "reason": "runtime on her PC not yet confirmed",
-   "evidence": "staged .ko: lib/modules/7.3.7-natalie-pc/kernel/drivers/i2c/i2c-smbus.ko"
+   "status": "PASS",
+   "reason": "loaded in live lsmod",
+   "evidence": "i2c_smbus              16384  1 i2c_i801"
   },
   {
    "id": "KHC-2430",
    "category": "host-pc-module",
    "title": "Module i915, loaded on her PC under the running kernel, is accounted for in the new kernel (built-in or staged .ko)",
    "target": "host-pc",
-   "status": "SKIP-PENDING",
-   "reason": "runtime on her PC not yet confirmed",
-   "evidence": "no staged .ko with this name (may be built-in or renamed)"
+   "status": "PASS",
+   "reason": "built-in per modules.builtin",
+   "evidence": "kernel/drivers/gpu/drm/i915/i915.ko"
   },
   {
    "id": "KHC-2431",
    "category": "host-pc-module",
    "title": "Module iTCO_wdt, loaded on her PC under the running kernel, is accounted for in the new kernel (built-in or staged .ko)",
    "target": "host-pc",
-   "status": "SKIP-PENDING",
-   "reason": "runtime on her PC not yet confirmed",
-   "evidence": "no staged .ko with this name (may be built-in or renamed)"
+   "status": "FAIL",
+   "reason": "module iTCO_wdt: not loaded in live lsmod, no .ko under /usr/lib/modules/7.3.7-natalie-pc, not in modules.builtin",
+   "evidence": "loaded=56 avail=94 builtin=313"
   },
   {
    "id": "KHC-2432",
    "category": "host-pc-module",
    "title": "Module intel_cstate, loaded on her PC under the running kernel, is accounted for in the new kernel (built-in or staged .ko)",
    "target": "host-pc",
-   "status": "SKIP-PENDING",
-   "reason": "runtime on her PC not yet confirmed",
-   "evidence": "no staged .ko with this name (may be built-in or renamed)"
+   "status": "PASS",
+   "reason": "built-in per modules.builtin",
+   "evidence": "kernel/arch/x86/events/intel/intel-cstate.ko"
   },
   {
    "id": "KHC-2433",
    "category": "host-pc-module",
    "title": "Module intel_gtt, loaded on her PC under the running kernel, is accounted for in the new kernel (built-in or staged .ko)",
    "target": "host-pc",
-   "status": "SKIP-PENDING",
-   "reason": "runtime on her PC not yet confirmed",
-   "evidence": "no staged .ko with this name (may be built-in or renamed)"
+   "status": "PASS",
+   "reason": "built-in per modules.builtin",
+   "evidence": "kernel/drivers/char/agp/intel-gtt.ko"
   },
   {
    "id": "KHC-2434",
    "category": "host-pc-module",
    "title": "Module intel_oc_wdt, loaded on her PC under the running kernel, is accounted for in the new kernel (built-in or staged .ko)",
    "target": "host-pc",
-   "status": "SKIP-PENDING",
-   "reason": "runtime on her PC not yet confirmed",
-   "evidence": "no staged .ko with this name (may be built-in or renamed)"
+   "status": "FAIL",
+   "reason": "module intel_oc_wdt: not loaded in live lsmod, no .ko under /usr/lib/modules/7.3.7-natalie-pc, not in modules.builtin",
+   "evidence": "loaded=56 avail=94 builtin=313"
   },
   {
    "id": "KHC-2435",
    "category": "host-pc-module",
    "title": "Module intel_pch_thermal, loaded on her PC under the running kernel, is accounted for in the new kernel (built-in or staged .ko)",
    "target": "host-pc",
-   "status": "SKIP-PENDING",
-   "reason": "runtime on her PC not yet confirmed",
-   "evidence": "staged .ko: lib/modules/7.3.7-natalie-pc/kernel/drivers/thermal/intel/intel_pch_thermal.ko"
+   "status": "PASS",
+   "reason": "loaded in live lsmod",
+   "evidence": "intel_pch_thermal      12288  0"
   },
   {
    "id": "KHC-2436",
    "category": "host-pc-module",
    "title": "Module intel_pmc_bxt, loaded on her PC under the running kernel, is accounted for in the new kernel (built-in or staged .ko)",
    "target": "host-pc",
-   "status": "SKIP-PENDING",
-   "reason": "runtime on her PC not yet confirmed",
-   "evidence": "no staged .ko with this name (may be built-in or renamed)"
+   "status": "FAIL",
+   "reason": "module intel_pmc_bxt: not loaded in live lsmod, no .ko under /usr/lib/modules/7.3.7-natalie-pc, not in modules.builtin",
+   "evidence": "loaded=56 avail=94 builtin=313"
   },
   {
    "id": "KHC-2437",
    "category": "host-pc-module",
    "title": "Module intel_pmc_core, loaded on her PC under the running kernel, is accounted for in the new kernel (built-in or staged .ko)",
    "target": "host-pc",
-   "status": "SKIP-PENDING",
-   "reason": "runtime on her PC not yet confirmed",
-   "evidence": "no staged .ko with this name (may be built-in or renamed)"
+   "status": "FAIL",
+   "reason": "module intel_pmc_core: not loaded in live lsmod, no .ko under /usr/lib/modules/7.3.7-natalie-pc, not in modules.builtin",
+   "evidence": "loaded=56 avail=94 builtin=313"
   },
   {
    "id": "KHC-2438",
    "category": "host-pc-module",
    "title": "Module intel_pmc_pwrm_telemetry, loaded on her PC under the running kernel, is accounted for in the new kernel (built-in or staged .ko)",
    "target": "host-pc",
-   "status": "SKIP-PENDING",
-   "reason": "runtime on her PC not yet confirmed",
-   "evidence": "no staged .ko with this name (may be built-in or renamed)"
+   "status": "FAIL",
+   "reason": "module intel_pmc_pwrm_telemetry: not loaded in live lsmod, no .ko under /usr/lib/modules/7.3.7-natalie-pc, not in modules.builtin",
+   "evidence": "loaded=56 avail=94 builtin=313"
   },
   {
    "id": "KHC-2439",
    "category": "host-pc-module",
    "title": "Module intel_pmc_ssram_telemetry, loaded on her PC under the running kernel, is accounted for in the new kernel (built-in or staged .ko)",
    "target": "host-pc",
-   "status": "SKIP-PENDING",
-   "reason": "runtime on her PC not yet confirmed",
-   "evidence": "no staged .ko with this name (may be built-in or renamed)"
+   "status": "FAIL",
+   "reason": "module intel_pmc_ssram_telemetry: not loaded in live lsmod, no .ko under /usr/lib/modules/7.3.7-natalie-pc, not in modules.builtin",
+   "evidence": "loaded=56 avail=94 builtin=313"
   },
   {
    "id": "KHC-2440",
    "category": "host-pc-module",
    "title": "Module intel_powerclamp, loaded on her PC under the running kernel, is accounted for in the new kernel (built-in or staged .ko)",
    "target": "host-pc",
-   "status": "SKIP-PENDING",
-   "reason": "runtime on her PC not yet confirmed",
-   "evidence": "no staged .ko with this name (may be built-in or renamed)"
+   "status": "FAIL",
+   "reason": "module intel_powerclamp: not loaded in live lsmod, no .ko under /usr/lib/modules/7.3.7-natalie-pc, not in modules.builtin",
+   "evidence": "loaded=56 avail=94 builtin=313"
   },
   {
    "id": "KHC-2441",
    "category": "host-pc-module",
    "title": "Module intel_rapl_common, loaded on her PC under the running kernel, is accounted for in the new kernel (built-in or staged .ko)",
    "target": "host-pc",
-   "status": "SKIP-PENDING",
-   "reason": "runtime on her PC not yet confirmed",
-   "evidence": "no staged .ko with this name (may be built-in or renamed)"
+   "status": "FAIL",
+   "reason": "module intel_rapl_common: not loaded in live lsmod, no .ko under /usr/lib/modules/7.3.7-natalie-pc, not in modules.builtin",
+   "evidence": "loaded=56 avail=94 builtin=313"
   },
   {
    "id": "KHC-2442",
    "category": "host-pc-module",
    "title": "Module intel_rapl_msr, loaded on her PC under the running kernel, is accounted for in the new kernel (built-in or staged .ko)",
    "target": "host-pc",
-   "status": "SKIP-PENDING",
-   "reason": "runtime on her PC not yet confirmed",
-   "evidence": "no staged .ko with this name (may be built-in or renamed)"
+   "status": "FAIL",
+   "reason": "module intel_rapl_msr: not loaded in live lsmod, no .ko under /usr/lib/modules/7.3.7-natalie-pc, not in modules.builtin",
+   "evidence": "loaded=56 avail=94 builtin=313"
   },
   {
    "id": "KHC-2443",
    "category": "host-pc-module",
    "title": "Module intel_tcc_cooling, loaded on her PC under the running kernel, is accounted for in the new kernel (built-in or staged .ko)",
    "target": "host-pc",
-   "status": "SKIP-PENDING",
-   "reason": "runtime on her PC not yet confirmed",
-   "evidence": "no staged .ko with this name (may be built-in or renamed)"
+   "status": "FAIL",
+   "reason": "module intel_tcc_cooling: not loaded in live lsmod, no .ko under /usr/lib/modules/7.3.7-natalie-pc, not in modules.builtin",
+   "evidence": "loaded=56 avail=94 builtin=313"
   },
   {
    "id": "KHC-2444",
    "category": "host-pc-module",
    "title": "Module intel_uncore, loaded on her PC under the running kernel, is accounted for in the new kernel (built-in or staged .ko)",
    "target": "host-pc",
-   "status": "SKIP-PENDING",
-   "reason": "runtime on her PC not yet confirmed",
-   "evidence": "no staged .ko with this name (may be built-in or renamed)"
+   "status": "PASS",
+   "reason": "built-in per modules.builtin",
+   "evidence": "kernel/arch/x86/events/intel/intel-uncore.ko"
   },
   {
    "id": "KHC-2445",
    "category": "host-pc-module",
    "title": "Module intel_uncore_frequency, loaded on her PC under the running kernel, is accounted for in the new kernel (built-in or staged .ko)",
    "target": "host-pc",
-   "status": "SKIP-PENDING",
-   "reason": "runtime on her PC not yet confirmed",
-   "evidence": "no staged .ko with this name (may be built-in or renamed)"
+   "status": "FAIL",
+   "reason": "module intel_uncore_frequency: not loaded in live lsmod, no .ko under /usr/lib/modules/7.3.7-natalie-pc, not in modules.builtin",
+   "evidence": "loaded=56 avail=94 builtin=313"
   },
   {
    "id": "KHC-2446",
    "category": "host-pc-module",
    "title": "Module intel_uncore_frequency_common, loaded on her PC under the running kernel, is accounted for in the new kernel (built-in or staged .ko)",
    "target": "host-pc",
-   "status": "SKIP-PENDING",
-   "reason": "runtime on her PC not yet confirmed",
-   "evidence": "no staged .ko with this name (may be built-in or renamed)"
+   "status": "FAIL",
+   "reason": "module intel_uncore_frequency_common: not loaded in live lsmod, no .ko under /usr/lib/modules/7.3.7-natalie-pc, not in modules.builtin",
+   "evidence": "loaded=56 avail=94 builtin=313"
   },
   {
    "id": "KHC-2447",
    "category": "host-pc-module",
    "title": "Module intel_vsec, loaded on her PC under the running kernel, is accounted for in the new kernel (built-in or staged .ko)",
    "target": "host-pc",
-   "status": "SKIP-PENDING",
-   "reason": "runtime on her PC not yet confirmed",
-   "evidence": "no staged .ko with this name (may be built-in or renamed)"
+   "status": "FAIL",
+   "reason": "module intel_vsec: not loaded in live lsmod, no .ko under /usr/lib/modules/7.3.7-natalie-pc, not in modules.builtin",
+   "evidence": "loaded=56 avail=94 builtin=313"
   },
   {
    "id": "KHC-2448",
    "category": "host-pc-module",
    "title": "Module ip6_tables, loaded on her PC under the running kernel, is accounted for in the new kernel (built-in or staged .ko)",
    "target": "host-pc",
-   "status": "SKIP-PENDING",
-   "reason": "runtime on her PC not yet confirmed",
-   "evidence": "no staged .ko with this name (may be built-in or renamed)"
+   "status": "FAIL",
+   "reason": "module ip6_tables: not loaded in live lsmod, no .ko under /usr/lib/modules/7.3.7-natalie-pc, not in modules.builtin",
+   "evidence": "loaded=56 avail=94 builtin=313"
   },
   {
    "id": "KHC-2449",
    "category": "host-pc-module",
    "title": "Module ip6table_filter, loaded on her PC under the running kernel, is accounted for in the new kernel (built-in or staged .ko)",
    "target": "host-pc",
-   "status": "SKIP-PENDING",
-   "reason": "runtime on her PC not yet confirmed",
-   "evidence": "no staged .ko with this name (may be built-in or renamed)"
+   "status": "FAIL",
+   "reason": "module ip6table_filter: not loaded in live lsmod, no .ko under /usr/lib/modules/7.3.7-natalie-pc, not in modules.builtin",
+   "evidence": "loaded=56 avail=94 builtin=313"
   },
   {
    "id": "KHC-2450",
    "category": "host-pc-module",
    "title": "Module ip_set, loaded on her PC under the running kernel, is accounted for in the new kernel (built-in or staged .ko)",
    "target": "host-pc",
-   "status": "SKIP-PENDING",
-   "reason": "runtime on her PC not yet confirmed",
-   "evidence": "no staged .ko with this name (may be built-in or renamed)"
+   "status": "FAIL",
+   "reason": "module ip_set: not loaded in live lsmod, no .ko under /usr/lib/modules/7.3.7-natalie-pc, not in modules.builtin",
+   "evidence": "loaded=56 avail=94 builtin=313"
   },
   {
    "id": "KHC-2451",
    "category": "host-pc-module",
    "title": "Module ip_tables, loaded on her PC under the running kernel, is accounted for in the new kernel (built-in or staged .ko)",
    "target": "host-pc",
-   "status": "SKIP-PENDING",
-   "reason": "runtime on her PC not yet confirmed",
-   "evidence": "no staged .ko with this name (may be built-in or renamed)"
+   "status": "FAIL",
+   "reason": "module ip_tables: not loaded in live lsmod, no .ko under /usr/lib/modules/7.3.7-natalie-pc, not in modules.builtin",
+   "evidence": "loaded=56 avail=94 builtin=313"
   },
   {
    "id": "KHC-2452",
    "category": "host-pc-module",
    "title": "Module iptable_filter, loaded on her PC under the running kernel, is accounted for in the new kernel (built-in or staged .ko)",
    "target": "host-pc",
-   "status": "SKIP-PENDING",
-   "reason": "runtime on her PC not yet confirmed",
-   "evidence": "no staged .ko with this name (may be built-in or renamed)"
+   "status": "FAIL",
+   "reason": "module iptable_filter: not loaded in live lsmod, no .ko under /usr/lib/modules/7.3.7-natalie-pc, not in modules.builtin",
+   "evidence": "loaded=56 avail=94 builtin=313"
   },
   {
    "id": "KHC-2453",
    "category": "host-pc-module",
    "title": "Module irqbypass, loaded on her PC under the running kernel, is accounted for in the new kernel (built-in or staged .ko)",
    "target": "host-pc",
-   "status": "SKIP-PENDING",
-   "reason": "runtime on her PC not yet confirmed",
-   "evidence": "staged .ko: lib/modules/7.3.7-natalie-pc/kernel/virt/lib/irqbypass.ko"
+   "status": "PASS",
+   "reason": "loaded in live lsmod",
+   "evidence": "irqbypass              16384  1 kvm"
   },
   {
    "id": "KHC-2454",
    "category": "host-pc-module",
    "title": "Module iwlmvm, loaded on her PC under the running kernel, is accounted for in the new kernel (built-in or staged .ko)",
    "target": "host-pc",
-   "status": "SKIP-PENDING",
-   "reason": "runtime on her PC not yet confirmed",
-   "evidence": "staged .ko: lib/modules/7.3.7-natalie-pc/kernel/drivers/net/wireless/intel/iwlwifi/mvm/iwlmvm.ko"
+   "status": "PASS",
+   "reason": "available as .ko in /usr/lib/modules/7.3.7-natalie-pc",
+   "evidence": "/usr/lib/modules/7.3.7-natalie-pc/kernel/drivers/net/wireless/intel/iwlwifi/mvm/iwlmvm.ko"
   },
   {
    "id": "KHC-2455",
    "category": "host-pc-module",
    "title": "Module iwlwifi, loaded on her PC under the running kernel, is accounted for in the new kernel (built-in or staged .ko)",
    "target": "host-pc",
-   "status": "SKIP-PENDING",
-   "reason": "runtime on her PC not yet confirmed",
-   "evidence": "staged .ko: lib/modules/7.3.7-natalie-pc/kernel/drivers/net/wireless/intel/iwlwifi/iwlwifi.ko"
+   "status": "PASS",
+   "reason": "loaded in live lsmod",
+   "evidence": "iwlwifi               569344  0"
   },
   {
    "id": "KHC-2456",
    "category": "host-pc-module",
    "title": "Module joydev, loaded on her PC under the running kernel, is accounted for in the new kernel (built-in or staged .ko)",
    "target": "host-pc",
-   "status": "SKIP-PENDING",
-   "reason": "runtime on her PC not yet confirmed",
-   "evidence": "no staged .ko with this name (may be built-in or renamed)"
+   "status": "FAIL",
+   "reason": "module joydev: not loaded in live lsmod, no .ko under /usr/lib/modules/7.3.7-natalie-pc, not in modules.builtin",
+   "evidence": "loaded=56 avail=94 builtin=313"
   },
   {
    "id": "KHC-2457",
    "category": "host-pc-module",
    "title": "Module kvm, loaded on her PC under the running kernel, is accounted for in the new kernel (built-in or staged .ko)",
    "target": "host-pc",
-   "status": "SKIP-PENDING",
-   "reason": "runtime on her PC not yet confirmed",
-   "evidence": "staged .ko: lib/modules/7.3.7-natalie-pc/kernel/arch/x86/kvm/kvm.ko"
+   "status": "PASS",
+   "reason": "loaded in live lsmod",
+   "evidence": "kvm                  1462272  1 kvm_intel"
   },
   {
    "id": "KHC-2458",
    "category": "host-pc-module",
    "title": "Module kvm_intel, loaded on her PC under the running kernel, is accounted for in the new kernel (built-in or staged .ko)",
    "target": "host-pc",
-   "status": "SKIP-PENDING",
-   "reason": "runtime on her PC not yet confirmed",
-   "evidence": "staged .ko: lib/modules/7.3.7-natalie-pc/kernel/arch/x86/kvm/kvm-intel.ko"
+   "status": "PASS",
+   "reason": "loaded in live lsmod",
+   "evidence": "kvm_intel             327680  0"
   },
   {
    "id": "KHC-2459",
    "category": "host-pc-module",
    "title": "Module libarc4, loaded on her PC under the running kernel, is accounted for in the new kernel (built-in or staged .ko)",
    "target": "host-pc",
-   "status": "SKIP-PENDING",
-   "reason": "runtime on her PC not yet confirmed",
-   "evidence": "staged .ko: lib/modules/7.3.7-natalie-pc/kernel/lib/crypto/libarc4.ko"
+   "status": "PASS",
+   "reason": "available as .ko in /usr/lib/modules/7.3.7-natalie-pc",
+   "evidence": "/usr/lib/modules/7.3.7-natalie-pc/kernel/lib/crypto/libarc4.ko"
   },
   {
    "id": "KHC-2460",
    "category": "host-pc-module",
    "title": "Module libphy, loaded on her PC under the running kernel, is accounted for in the new kernel (built-in or staged .ko)",
    "target": "host-pc",
-   "status": "SKIP-PENDING",
-   "reason": "runtime on her PC not yet confirmed",
-   "evidence": "no staged .ko with this name (may be built-in or renamed)"
+   "status": "PASS",
+   "reason": "built-in per modules.builtin",
+   "evidence": "kernel/drivers/net/phy/libphy.ko"
   },
   {
    "id": "KHC-2461",
    "category": "host-pc-module",
    "title": "Module llc, loaded on her PC under the running kernel, is accounted for in the new kernel (built-in or staged .ko)",
    "target": "host-pc",
-   "status": "SKIP-PENDING",
-   "reason": "runtime on her PC not yet confirmed",
-   "evidence": "staged .ko: lib/modules/7.3.7-natalie-pc/kernel/net/llc/llc.ko"
+   "status": "PASS",
+   "reason": "available as .ko in /usr/lib/modules/7.3.7-natalie-pc",
+   "evidence": "/usr/lib/modules/7.3.7-natalie-pc/kernel/net/llc/llc.ko"
   },
   {
    "id": "KHC-2462",
    "category": "host-pc-module",
    "title": "Module loop, loaded on her PC under the running kernel, is accounted for in the new kernel (built-in or staged .ko)",
    "target": "host-pc",
-   "status": "SKIP-PENDING",
-   "reason": "runtime on her PC not yet confirmed",
-   "evidence": "no staged .ko with this name (may be built-in or renamed)"
+   "status": "PASS",
+   "reason": "built-in per modules.builtin",
+   "evidence": "kernel/drivers/block/loop.ko"
   },
   {
    "id": "KHC-2463",
    "category": "host-pc-module",
    "title": "Module lz4hc_compress, loaded on her PC under the running kernel, is accounted for in the new kernel (built-in or staged .ko)",
    "target": "host-pc",
-   "status": "SKIP-PENDING",
-   "reason": "runtime on her PC not yet confirmed",
-   "evidence": "no staged .ko with this name (may be built-in or renamed)"
+   "status": "FAIL",
+   "reason": "module lz4hc_compress: not loaded in live lsmod, no .ko under /usr/lib/modules/7.3.7-natalie-pc, not in modules.builtin",
+   "evidence": "loaded=56 avail=94 builtin=313"
   },
   {
    "id": "KHC-2464",
    "category": "host-pc-module",
    "title": "Module mac80211, loaded on her PC under the running kernel, is accounted for in the new kernel (built-in or staged .ko)",
    "target": "host-pc",
-   "status": "SKIP-PENDING",
-   "reason": "runtime on her PC not yet confirmed",
-   "evidence": "staged .ko: lib/modules/7.3.7-natalie-pc/kernel/net/mac80211/mac80211.ko"
+   "status": "PASS",
+   "reason": "available as .ko in /usr/lib/modules/7.3.7-natalie-pc",
+   "evidence": "/usr/lib/modules/7.3.7-natalie-pc/kernel/net/mac80211/mac80211.ko"
   },
   {
    "id": "KHC-2465",
    "category": "host-pc-module",
    "title": "Module mac_hid, loaded on her PC under the running kernel, is accounted for in the new kernel (built-in or staged .ko)",
    "target": "host-pc",
-   "status": "SKIP-PENDING",
-   "reason": "runtime on her PC not yet confirmed",
-   "evidence": "no staged .ko with this name (may be built-in or renamed)"
+   "status": "PASS",
+   "reason": "built-in per modules.builtin",
+   "evidence": "kernel/drivers/macintosh/mac_hid.ko"
   },
   {
    "id": "KHC-2466",
    "category": "host-pc-module",
    "title": "Module mc, loaded on her PC under the running kernel, is accounted for in the new kernel (built-in or staged .ko)",
    "target": "host-pc",
-   "status": "SKIP-PENDING",
-   "reason": "runtime on her PC not yet confirmed",
-   "evidence": "staged .ko: lib/modules/7.3.7-natalie-pc/kernel/drivers/media/mc/mc.ko"
+   "status": "PASS",
+   "reason": "loaded in live lsmod",
+   "evidence": "mc                     77824  5 videodev,snd_usb_audio,videobuf2_v4l2,uvcvideo,videobuf2_common"
   },
   {
    "id": "KHC-2467",
    "category": "host-pc-module",
    "title": "Module mdio_bus, loaded on her PC under the running kernel, is accounted for in the new kernel (built-in or staged .ko)",
    "target": "host-pc",
-   "status": "SKIP-PENDING",
-   "reason": "runtime on her PC not yet confirmed",
-   "evidence": "no staged .ko with this name (may be built-in or renamed)"
+   "status": "PASS",
+   "reason": "built-in per modules.builtin",
+   "evidence": "kernel/drivers/net/phy/mdio_bus.ko"
   },
   {
    "id": "KHC-2468",
    "category": "host-pc-module",
    "title": "Module mdio_devres, loaded on her PC under the running kernel, is accounted for in the new kernel (built-in or staged .ko)",
    "target": "host-pc",
-   "status": "SKIP-PENDING",
-   "reason": "runtime on her PC not yet confirmed",
-   "evidence": "no staged .ko with this name (may be built-in or renamed)"
+   "status": "PASS",
+   "reason": "built-in per modules.builtin",
+   "evidence": "kernel/drivers/net/phy/mdio_devres.ko"
   },
   {
    "id": "KHC-2469",
    "category": "host-pc-module",
    "title": "Module mei, loaded on her PC under the running kernel, is accounted for in the new kernel (built-in or staged .ko)",
    "target": "host-pc",
-   "status": "SKIP-PENDING",
-   "reason": "runtime on her PC not yet confirmed",
-   "evidence": "no staged .ko with this name (may be built-in or renamed)"
+   "status": "PASS",
+   "reason": "built-in per modules.builtin",
+   "evidence": "kernel/drivers/misc/mei/mei.ko"
   },
   {
    "id": "KHC-2470",
    "category": "host-pc-module",
    "title": "Module mei_hdcp, loaded on her PC under the running kernel, is accounted for in the new kernel (built-in or staged .ko)",
    "target": "host-pc",
-   "status": "SKIP-PENDING",
-   "reason": "runtime on her PC not yet confirmed",
-   "evidence": "no staged .ko with this name (may be built-in or renamed)"
+   "status": "FAIL",
+   "reason": "module mei_hdcp: not loaded in live lsmod, no .ko under /usr/lib/modules/7.3.7-natalie-pc, not in modules.builtin",
+   "evidence": "loaded=56 avail=94 builtin=313"
   },
   {
    "id": "KHC-2471",
    "category": "host-pc-module",
    "title": "Module mei_me, loaded on her PC under the running kernel, is accounted for in the new kernel (built-in or staged .ko)",
    "target": "host-pc",
-   "status": "SKIP-PENDING",
-   "reason": "runtime on her PC not yet confirmed",
-   "evidence": "no staged .ko with this name (may be built-in or renamed)"
+   "status": "PASS",
+   "reason": "built-in per modules.builtin",
+   "evidence": "kernel/drivers/misc/mei/mei-me.ko"
   },
   {
    "id": "KHC-2472",
    "category": "host-pc-module",
    "title": "Module mei_pxp, loaded on her PC under the running kernel, is accounted for in the new kernel (built-in or staged .ko)",
    "target": "host-pc",
-   "status": "SKIP-PENDING",
-   "reason": "runtime on her PC not yet confirmed",
-   "evidence": "no staged .ko with this name (may be built-in or renamed)"
+   "status": "FAIL",
+   "reason": "module mei_pxp: not loaded in live lsmod, no .ko under /usr/lib/modules/7.3.7-natalie-pc, not in modules.builtin",
+   "evidence": "loaded=56 avail=94 builtin=313"
   },
   {
    "id": "KHC-2473",
    "category": "host-pc-module",
    "title": "Module mousedev, loaded on her PC under the running kernel, is accounted for in the new kernel (built-in or staged .ko)",
    "target": "host-pc",
-   "status": "SKIP-PENDING",
-   "reason": "runtime on her PC not yet confirmed",
-   "evidence": "no staged .ko with this name (may be built-in or renamed)"
+   "status": "FAIL",
+   "reason": "module mousedev: not loaded in live lsmod, no .ko under /usr/lib/modules/7.3.7-natalie-pc, not in modules.builtin",
+   "evidence": "loaded=56 avail=94 builtin=313"
   },
   {
    "id": "KHC-2474",
    "category": "host-pc-module",
    "title": "Module mtd, loaded on her PC under the running kernel, is accounted for in the new kernel (built-in or staged .ko)",
    "target": "host-pc",
-   "status": "SKIP-PENDING",
-   "reason": "runtime on her PC not yet confirmed",
-   "evidence": "no staged .ko with this name (may be built-in or renamed)"
+   "status": "FAIL",
+   "reason": "module mtd: not loaded in live lsmod, no .ko under /usr/lib/modules/7.3.7-natalie-pc, not in modules.builtin",
+   "evidence": "loaded=56 avail=94 builtin=313"
   },
   {
    "id": "KHC-2475",
    "category": "host-pc-module",
    "title": "Module nf_conntrack, loaded on her PC under the running kernel, is accounted for in the new kernel (built-in or staged .ko)",
    "target": "host-pc",
-   "status": "SKIP-PENDING",
-   "reason": "runtime on her PC not yet confirmed",
-   "evidence": "no staged .ko with this name (may be built-in or renamed)"
+   "status": "PASS",
+   "reason": "built-in per modules.builtin",
+   "evidence": "kernel/net/netfilter/nf_conntrack.ko"
   },
   {
    "id": "KHC-2476",
    "category": "host-pc-module",
    "title": "Module nf_defrag_ipv4, loaded on her PC under the running kernel, is accounted for in the new kernel (built-in or staged .ko)",
    "target": "host-pc",
-   "status": "SKIP-PENDING",
-   "reason": "runtime on her PC not yet confirmed",
-   "evidence": "no staged .ko with this name (may be built-in or renamed)"
+   "status": "PASS",
+   "reason": "built-in per modules.builtin",
+   "evidence": "kernel/net/ipv4/netfilter/nf_defrag_ipv4.ko"
   },
   {
    "id": "KHC-2477",
    "category": "host-pc-module",
    "title": "Module nf_defrag_ipv6, loaded on her PC under the running kernel, is accounted for in the new kernel (built-in or staged .ko)",
    "target": "host-pc",
-   "status": "SKIP-PENDING",
-   "reason": "runtime on her PC not yet confirmed",
-   "evidence": "no staged .ko with this name (may be built-in or renamed)"
+   "status": "PASS",
+   "reason": "built-in per modules.builtin",
+   "evidence": "kernel/net/ipv6/netfilter/nf_defrag_ipv6.ko"
   },
   {
    "id": "KHC-2478",
    "category": "host-pc-module",
    "title": "Module nf_nat, loaded on her PC under the running kernel, is accounted for in the new kernel (built-in or staged .ko)",
    "target": "host-pc",
-   "status": "SKIP-PENDING",
-   "reason": "runtime on her PC not yet confirmed",
-   "evidence": "no staged .ko with this name (may be built-in or renamed)"
+   "status": "PASS",
+   "reason": "built-in per modules.builtin",
+   "evidence": "kernel/net/netfilter/nf_nat.ko"
   },
   {
    "id": "KHC-2479",
    "category": "host-pc-module",
    "title": "Module nf_tables, loaded on her PC under the running kernel, is accounted for in the new kernel (built-in or staged .ko)",
    "target": "host-pc",
-   "status": "SKIP-PENDING",
-   "reason": "runtime on her PC not yet confirmed",
-   "evidence": "staged .ko: lib/modules/7.3.7-natalie-pc/kernel/net/netfilter/nf_tables.ko"
+   "status": "PASS",
+   "reason": "loaded in live lsmod",
+   "evidence": "nf_tables             397312  0"
   },
   {
    "id": "KHC-2480",
    "category": "host-pc-module",
    "title": "Module nft_chain_nat, loaded on her PC under the running kernel, is accounted for in the new kernel (built-in or staged .ko)",
    "target": "host-pc",
-   "status": "SKIP-PENDING",
-   "reason": "runtime on her PC not yet confirmed",
-   "evidence": "no staged .ko with this name (may be built-in or renamed)"
+   "status": "FAIL",
+   "reason": "module nft_chain_nat: not loaded in live lsmod, no .ko under /usr/lib/modules/7.3.7-natalie-pc, not in modules.builtin",
+   "evidence": "loaded=56 avail=94 builtin=313"
   },
   {
    "id": "KHC-2481",
    "category": "host-pc-module",
    "title": "Module nft_compat, loaded on her PC under the running kernel, is accounted for in the new kernel (built-in or staged .ko)",
    "target": "host-pc",
-   "status": "SKIP-PENDING",
-   "reason": "runtime on her PC not yet confirmed",
-   "evidence": "no staged .ko with this name (may be built-in or renamed)"
+   "status": "FAIL",
+   "reason": "module nft_compat: not loaded in live lsmod, no .ko under /usr/lib/modules/7.3.7-natalie-pc, not in modules.builtin",
+   "evidence": "loaded=56 avail=94 builtin=313"
   },
   {
    "id": "KHC-2482",
    "category": "host-pc-module",
    "title": "Module ntsync, loaded on her PC under the running kernel, is accounted for in the new kernel (built-in or staged .ko)",
    "target": "host-pc",
-   "status": "SKIP-PENDING",
-   "reason": "runtime on her PC not yet confirmed",
-   "evidence": "no staged .ko with this name (may be built-in or renamed)"
+   "status": "FAIL",
+   "reason": "module ntsync: not loaded in live lsmod, no .ko under /usr/lib/modules/7.3.7-natalie-pc, not in modules.builtin",
+   "evidence": "loaded=56 avail=94 builtin=313"
   },
   {
    "id": "KHC-2483",
    "category": "host-pc-module",
    "title": "Module nvme, loaded on her PC under the running kernel, is accounted for in the new kernel (built-in or staged .ko)",
    "target": "host-pc",
-   "status": "SKIP-PENDING",
-   "reason": "runtime on her PC not yet confirmed",
-   "evidence": "no staged .ko with this name (may be built-in or renamed)"
+   "status": "FAIL",
+   "reason": "module nvme: not loaded in live lsmod, no .ko under /usr/lib/modules/7.3.7-natalie-pc, not in modules.builtin",
+   "evidence": "loaded=56 avail=94 builtin=313"
   },
   {
    "id": "KHC-2484",
    "category": "host-pc-module",
    "title": "Module nvme_auth, loaded on her PC under the running kernel, is accounted for in the new kernel (built-in or staged .ko)",
    "target": "host-pc",
-   "status": "SKIP-PENDING",
-   "reason": "runtime on her PC not yet confirmed",
-   "evidence": "no staged .ko with this name (may be built-in or renamed)"
+   "status": "FAIL",
+   "reason": "module nvme_auth: not loaded in live lsmod, no .ko under /usr/lib/modules/7.3.7-natalie-pc, not in modules.builtin",
+   "evidence": "loaded=56 avail=94 builtin=313"
   },
   {
    "id": "KHC-2485",
    "category": "host-pc-module",
    "title": "Module nvme_core, loaded on her PC under the running kernel, is accounted for in the new kernel (built-in or staged .ko)",
    "target": "host-pc",
-   "status": "SKIP-PENDING",
-   "reason": "runtime on her PC not yet confirmed",
-   "evidence": "no staged .ko with this name (may be built-in or renamed)"
+   "status": "FAIL",
+   "reason": "module nvme_core: not loaded in live lsmod, no .ko under /usr/lib/modules/7.3.7-natalie-pc, not in modules.builtin",
+   "evidence": "loaded=56 avail=94 builtin=313"
   },
   {
    "id": "KHC-2486",
    "category": "host-pc-module",
    "title": "Module nvme_keyring, loaded on her PC under the running kernel, is accounted for in the new kernel (built-in or staged .ko)",
    "target": "host-pc",
-   "status": "SKIP-PENDING",
-   "reason": "runtime on her PC not yet confirmed",
-   "evidence": "no staged .ko with this name (may be built-in or renamed)"
+   "status": "FAIL",
+   "reason": "module nvme_keyring: not loaded in live lsmod, no .ko under /usr/lib/modules/7.3.7-natalie-pc, not in modules.builtin",
+   "evidence": "loaded=56 avail=94 builtin=313"
   },
   {
    "id": "KHC-2487",
    "category": "host-pc-module",
    "title": "Module overlay, loaded on her PC under the running kernel, is accounted for in the new kernel (built-in or staged .ko)",
    "target": "host-pc",
-   "status": "SKIP-PENDING",
-   "reason": "runtime on her PC not yet confirmed",
-   "evidence": "staged .ko: lib/modules/7.3.7-natalie-pc/kernel/fs/overlayfs/overlay.ko"
+   "status": "PASS",
+   "reason": "loaded in live lsmod",
+   "evidence": "overlay               200704  0"
   },
   {
    "id": "KHC-2488",
    "category": "host-pc-module",
    "title": "Module pcspkr, loaded on her PC under the running kernel, is accounted for in the new kernel (built-in or staged .ko)",
    "target": "host-pc",
-   "status": "SKIP-PENDING",
-   "reason": "runtime on her PC not yet confirmed",
-   "evidence": "no staged .ko with this name (may be built-in or renamed)"
+   "status": "FAIL",
+   "reason": "module pcspkr: not loaded in live lsmod, no .ko under /usr/lib/modules/7.3.7-natalie-pc, not in modules.builtin",
+   "evidence": "loaded=56 avail=94 builtin=313"
   },
   {
    "id": "KHC-2489",
    "category": "host-pc-module",
    "title": "Module phy_package, loaded on her PC under the running kernel, is accounted for in the new kernel (built-in or staged .ko)",
    "target": "host-pc",
-   "status": "SKIP-PENDING",
-   "reason": "runtime on her PC not yet confirmed",
-   "evidence": "no staged .ko with this name (may be built-in or renamed)"
+   "status": "PASS",
+   "reason": "built-in per modules.builtin",
+   "evidence": "kernel/drivers/net/phy/phy_package.ko"
   },
   {
    "id": "KHC-2490",
    "category": "host-pc-module",
    "title": "Module pinctrl_cannonlake, loaded on her PC under the running kernel, is accounted for in the new kernel (built-in or staged .ko)",
    "target": "host-pc",
-   "status": "SKIP-PENDING",
-   "reason": "runtime on her PC not yet confirmed",
-   "evidence": "no staged .ko with this name (may be built-in or renamed)"
+   "status": "FAIL",
+   "reason": "module pinctrl_cannonlake: not loaded in live lsmod, no .ko under /usr/lib/modules/7.3.7-natalie-pc, not in modules.builtin",
+   "evidence": "loaded=56 avail=94 builtin=313"
   },
   {
    "id": "KHC-2491",
    "category": "host-pc-module",
    "title": "Module pkcs8_key_parser, loaded on her PC under the running kernel, is accounted for in the new kernel (built-in or staged .ko)",
    "target": "host-pc",
-   "status": "SKIP-PENDING",
-   "reason": "runtime on her PC not yet confirmed",
-   "evidence": "no staged .ko with this name (may be built-in or renamed)"
+   "status": "FAIL",
+   "reason": "module pkcs8_key_parser: not loaded in live lsmod, no .ko under /usr/lib/modules/7.3.7-natalie-pc, not in modules.builtin",
+   "evidence": "loaded=56 avail=94 builtin=313"
   },
   {
    "id": "KHC-2492",
    "category": "host-pc-module",
    "title": "Module pmt_class, loaded on her PC under the running kernel, is accounted for in the new kernel (built-in or staged .ko)",
    "target": "host-pc",
-   "status": "SKIP-PENDING",
-   "reason": "runtime on her PC not yet confirmed",
-   "evidence": "no staged .ko with this name (may be built-in or renamed)"
+   "status": "FAIL",
+   "reason": "module pmt_class: not loaded in live lsmod, no .ko under /usr/lib/modules/7.3.7-natalie-pc, not in modules.builtin",
+   "evidence": "loaded=56 avail=94 builtin=313"
   },
   {
    "id": "KHC-2493",
    "category": "host-pc-module",
    "title": "Module pmt_discovery, loaded on her PC under the running kernel, is accounted for in the new kernel (built-in or staged .ko)",
    "target": "host-pc",
-   "status": "SKIP-PENDING",
-   "reason": "runtime on her PC not yet confirmed",
-   "evidence": "no staged .ko with this name (may be built-in or renamed)"
+   "status": "FAIL",
+   "reason": "module pmt_discovery: not loaded in live lsmod, no .ko under /usr/lib/modules/7.3.7-natalie-pc, not in modules.builtin",
+   "evidence": "loaded=56 avail=94 builtin=313"
   },
   {
    "id": "KHC-2494",
    "category": "host-pc-module",
    "title": "Module pmt_telemetry, loaded on her PC under the running kernel, is accounted for in the new kernel (built-in or staged .ko)",
    "target": "host-pc",
-   "status": "SKIP-PENDING",
-   "reason": "runtime on her PC not yet confirmed",
-   "evidence": "no staged .ko with this name (may be built-in or renamed)"
+   "status": "FAIL",
+   "reason": "module pmt_telemetry: not loaded in live lsmod, no .ko under /usr/lib/modules/7.3.7-natalie-pc, not in modules.builtin",
+   "evidence": "loaded=56 avail=94 builtin=313"
   },
   {
    "id": "KHC-2495",
    "category": "host-pc-module",
    "title": "Module pps_core, loaded on her PC under the running kernel, is accounted for in the new kernel (built-in or staged .ko)",
    "target": "host-pc",
-   "status": "SKIP-PENDING",
-   "reason": "runtime on her PC not yet confirmed",
-   "evidence": "no staged .ko with this name (may be built-in or renamed)"
+   "status": "PASS",
+   "reason": "built-in per modules.builtin",
+   "evidence": "kernel/drivers/pps/pps_core.ko"
   },
   {
    "id": "KHC-2496",
    "category": "host-pc-module",
    "title": "Module ptp, loaded on her PC under the running kernel, is accounted for in the new kernel (built-in or staged .ko)",
    "target": "host-pc",
-   "status": "SKIP-PENDING",
-   "reason": "runtime on her PC not yet confirmed",
-   "evidence": "no staged .ko with this name (may be built-in or renamed)"
+   "status": "PASS",
+   "reason": "built-in per modules.builtin",
+   "evidence": "kernel/drivers/ptp/ptp.ko"
   },
   {
    "id": "KHC-2497",
    "category": "host-pc-module",
    "title": "Module qrtr, loaded on her PC under the running kernel, is accounted for in the new kernel (built-in or staged .ko)",
    "target": "host-pc",
-   "status": "SKIP-PENDING",
-   "reason": "runtime on her PC not yet confirmed",
-   "evidence": "no staged .ko with this name (may be built-in or renamed)"
+   "status": "FAIL",
+   "reason": "module qrtr: not loaded in live lsmod, no .ko under /usr/lib/modules/7.3.7-natalie-pc, not in modules.builtin",
+   "evidence": "loaded=56 avail=94 builtin=313"
   },
   {
    "id": "KHC-2498",
    "category": "host-pc-module",
    "title": "Module r8169, loaded on her PC under the running kernel, is accounted for in the new kernel (built-in or staged .ko)",
    "target": "host-pc",
-   "status": "SKIP-PENDING",
-   "reason": "runtime on her PC not yet confirmed",
-   "evidence": "no staged .ko with this name (may be built-in or renamed)"
+   "status": "PASS",
+   "reason": "built-in per modules.builtin",
+   "evidence": "kernel/drivers/net/ethernet/realtek/r8169.ko"
   },
   {
    "id": "KHC-2499",
    "category": "host-pc-module",
    "title": "Module rapl, loaded on her PC under the running kernel, is accounted for in the new kernel (built-in or staged .ko)",
    "target": "host-pc",
-   "status": "SKIP-PENDING",
-   "reason": "runtime on her PC not yet confirmed",
-   "evidence": "no staged .ko with this name (may be built-in or renamed)"
+   "status": "PASS",
+   "reason": "built-in per modules.builtin",
+   "evidence": "kernel/arch/x86/events/rapl.ko"
   },
   {
    "id": "KHC-2500",
    "category": "host-pc-module",
    "title": "Module realtek, loaded on her PC under the running kernel, is accounted for in the new kernel (built-in or staged .ko)",
    "target": "host-pc",
-   "status": "SKIP-PENDING",
-   "reason": "runtime on her PC not yet confirmed",
-   "evidence": "no staged .ko with this name (may be built-in or renamed)"
+   "status": "PASS",
+   "reason": "built-in per modules.builtin",
+   "evidence": "kernel/drivers/net/phy/realtek/realtek.ko"
   },
   {
    "id": "KHC-2501",
    "category": "host-pc-module",
    "title": "Module rfcomm, loaded on her PC under the running kernel, is accounted for in the new kernel (built-in or staged .ko)",
    "target": "host-pc",
-   "status": "SKIP-PENDING",
-   "reason": "runtime on her PC not yet confirmed",
-   "evidence": "no staged .ko with this name (may be built-in or renamed)"
+   "status": "FAIL",
+   "reason": "module rfcomm: not loaded in live lsmod, no .ko under /usr/lib/modules/7.3.7-natalie-pc, not in modules.builtin",
+   "evidence": "loaded=56 avail=94 builtin=313"
   },
   {
    "id": "KHC-2502",
    "category": "host-pc-module",
    "title": "Module rfkill, loaded on her PC under the running kernel, is accounted for in the new kernel (built-in or staged .ko)",
    "target": "host-pc",
-   "status": "SKIP-PENDING",
-   "reason": "runtime on her PC not yet confirmed",
-   "evidence": "no staged .ko with this name (may be built-in or renamed)"
+   "status": "PASS",
+   "reason": "built-in per modules.builtin",
+   "evidence": "kernel/net/rfkill/rfkill.ko"
   },
   {
    "id": "KHC-2503",
    "category": "host-pc-module",
    "title": "Module sg, loaded on her PC under the running kernel, is accounted for in the new kernel (built-in or staged .ko)",
    "target": "host-pc",
-   "status": "SKIP-PENDING",
-   "reason": "runtime on her PC not yet confirmed",
-   "evidence": "no staged .ko with this name (may be built-in or renamed)"
+   "status": "PASS",
+   "reason": "built-in per modules.builtin",
+   "evidence": "kernel/drivers/scsi/sg.ko"
   },
   {
    "id": "KHC-2504",
    "category": "host-pc-module",
    "title": "Module snd, loaded on her PC under the running kernel, is accounted for in the new kernel (built-in or staged .ko)",
    "target": "host-pc",
-   "status": "SKIP-PENDING",
-   "reason": "runtime on her PC not yet confirmed",
-   "evidence": "no staged .ko with this name (may be built-in or renamed)"
+   "status": "PASS",
+   "reason": "built-in per modules.builtin",
+   "evidence": "kernel/sound/core/snd.ko"
   },
   {
    "id": "KHC-2505",
    "category": "host-pc-module",
    "title": "Module snd_compress, loaded on her PC under the running kernel, is accounted for in the new kernel (built-in or staged .ko)",
    "target": "host-pc",
-   "status": "SKIP-PENDING",
-   "reason": "runtime on her PC not yet confirmed",
-   "evidence": "staged .ko: lib/modules/7.3.7-natalie-pc/kernel/sound/core/snd-compress.ko"
+   "status": "PASS",
+   "reason": "loaded in live lsmod",
+   "evidence": "snd_compress           24576  1 snd_soc_core"
   },
   {
    "id": "KHC-2506",
    "category": "host-pc-module",
    "title": "Module snd_ctl_led, loaded on her PC under the running kernel, is accounted for in the new kernel (built-in or staged .ko)",
    "target": "host-pc",
-   "status": "SKIP-PENDING",
-   "reason": "runtime on her PC not yet confirmed",
-   "evidence": "no staged .ko with this name (may be built-in or renamed)"
+   "status": "FAIL",
+   "reason": "module snd_ctl_led: not loaded in live lsmod, no .ko under /usr/lib/modules/7.3.7-natalie-pc, not in modules.builtin",
+   "evidence": "loaded=56 avail=94 builtin=313"
   },
   {
    "id": "KHC-2507",
    "category": "host-pc-module",
    "title": "Module snd_hda_codec, loaded on her PC under the running kernel, is accounted for in the new kernel (built-in or staged .ko)",
    "target": "host-pc",
-   "status": "SKIP-PENDING",
-   "reason": "runtime on her PC not yet confirmed",
-   "evidence": "staged .ko: lib/modules/7.3.7-natalie-pc/kernel/sound/hda/common/snd-hda-codec.ko"
+   "status": "PASS",
+   "reason": "loaded in live lsmod",
+   "evidence": "snd_hda_codec         192512  1 snd_hda_intel"
   },
   {
    "id": "KHC-2508",
    "category": "host-pc-module",
    "title": "Module snd_hda_codec_alc269, loaded on her PC under the running kernel, is accounted for in the new kernel (built-in or staged .ko)",
    "target": "host-pc",
-   "status": "SKIP-PENDING",
-   "reason": "runtime on her PC not yet confirmed",
-   "evidence": "no staged .ko with this name (may be built-in or renamed)"
+   "status": "FAIL",
+   "reason": "module snd_hda_codec_alc269: not loaded in live lsmod, no .ko under /usr/lib/modules/7.3.7-natalie-pc, not in modules.builtin",
+   "evidence": "loaded=56 avail=94 builtin=313"
   },
   {
    "id": "KHC-2509",
    "category": "host-pc-module",
    "title": "Module snd_hda_codec_generic, loaded on her PC under the running kernel, is accounted for in the new kernel (built-in or staged .ko)",
    "target": "host-pc",
-   "status": "SKIP-PENDING",
-   "reason": "runtime on her PC not yet confirmed",
-   "evidence": "no staged .ko with this name (may be built-in or renamed)"
+   "status": "FAIL",
+   "reason": "module snd_hda_codec_generic: not loaded in live lsmod, no .ko under /usr/lib/modules/7.3.7-natalie-pc, not in modules.builtin",
+   "evidence": "loaded=56 avail=94 builtin=313"
   },
   {
    "id": "KHC-2510",
    "category": "host-pc-module",
    "title": "Module snd_hda_codec_hdmi, loaded on her PC under the running kernel, is accounted for in the new kernel (built-in or staged .ko)",
    "target": "host-pc",
-   "status": "SKIP-PENDING",
-   "reason": "runtime on her PC not yet confirmed",
-   "evidence": "no staged .ko with this name (may be built-in or renamed)"
+   "status": "FAIL",
+   "reason": "module snd_hda_codec_hdmi: not loaded in live lsmod, no .ko under /usr/lib/modules/7.3.7-natalie-pc, not in modules.builtin",
+   "evidence": "loaded=56 avail=94 builtin=313"
   },
   {
    "id": "KHC-2511",
    "category": "host-pc-module",
    "title": "Module snd_hda_codec_intelhdmi, loaded on her PC under the running kernel, is accounted for in the new kernel (built-in or staged .ko)",
    "target": "host-pc",
-   "status": "SKIP-PENDING",
-   "reason": "runtime on her PC not yet confirmed",
-   "evidence": "no staged .ko with this name (may be built-in or renamed)"
+   "status": "FAIL",
+   "reason": "module snd_hda_codec_intelhdmi: not loaded in live lsmod, no .ko under /usr/lib/modules/7.3.7-natalie-pc, not in modules.builtin",
+   "evidence": "loaded=56 avail=94 builtin=313"
   },
   {
    "id": "KHC-2512",
    "category": "host-pc-module",
    "title": "Module snd_hda_codec_realtek_lib, loaded on her PC under the running kernel, is accounted for in the new kernel (built-in or staged .ko)",
    "target": "host-pc",
-   "status": "SKIP-PENDING",
-   "reason": "runtime on her PC not yet confirmed",
-   "evidence": "no staged .ko with this name (may be built-in or renamed)"
+   "status": "FAIL",
+   "reason": "module snd_hda_codec_realtek_lib: not loaded in live lsmod, no .ko under /usr/lib/modules/7.3.7-natalie-pc, not in modules.builtin",
+   "evidence": "loaded=56 avail=94 builtin=313"
   },
   {
    "id": "KHC-2513",
    "category": "host-pc-module",
    "title": "Module snd_hda_core, loaded on her PC under the running kernel, is accounted for in the new kernel (built-in or staged .ko)",
    "target": "host-pc",
-   "status": "SKIP-PENDING",
-   "reason": "runtime on her PC not yet confirmed",
-   "evidence": "staged .ko: lib/modules/7.3.7-natalie-pc/kernel/sound/hda/core/snd-hda-core.ko"
+   "status": "PASS",
+   "reason": "loaded in live lsmod",
+   "evidence": "snd_hda_core          151552  3 snd_hda_intel,snd_hda_ext_core,snd_hda_codec"
   },
   {
    "id": "KHC-2514",
    "category": "host-pc-module",
    "title": "Module snd_hda_ext_core, loaded on her PC under the running kernel, is accounted for in the new kernel (built-in or staged .ko)",
    "target": "host-pc",
-   "status": "SKIP-PENDING",
-   "reason": "runtime on her PC not yet confirmed",
-   "evidence": "staged .ko: lib/modules/7.3.7-natalie-pc/kernel/sound/hda/core/ext/snd-hda-ext-core.ko"
+   "status": "PASS",
+   "reason": "loaded in live lsmod",
+   "evidence": "snd_hda_ext_core       32768  1 snd_sof_intel_hda_common"
   },
   {
    "id": "KHC-2515",
    "category": "host-pc-module",
    "title": "Module snd_hda_intel, loaded on her PC under the running kernel, is accounted for in the new kernel (built-in or staged .ko)",
    "target": "host-pc",
-   "status": "SKIP-PENDING",
-   "reason": "runtime on her PC not yet confirmed",
-   "evidence": "staged .ko: lib/modules/7.3.7-natalie-pc/kernel/sound/hda/controllers/snd-hda-intel.ko"
+   "status": "PASS",
+   "reason": "loaded in live lsmod",
+   "evidence": "snd_hda_intel          53248  0"
   },
   {
    "id": "KHC-2516",
    "category": "host-pc-module",
    "title": "Module snd_hda_scodec_component, loaded on her PC under the running kernel, is accounted for in the new kernel (built-in or staged .ko)",
    "target": "host-pc",
-   "status": "SKIP-PENDING",
-   "reason": "runtime on her PC not yet confirmed",
-   "evidence": "no staged .ko with this name (may be built-in or renamed)"
+   "status": "FAIL",
+   "reason": "module snd_hda_scodec_component: not loaded in live lsmod, no .ko under /usr/lib/modules/7.3.7-natalie-pc, not in modules.builtin",
+   "evidence": "loaded=56 avail=94 builtin=313"
   },
   {
    "id": "KHC-2517",
    "category": "host-pc-module",
    "title": "Module snd_hrtimer, loaded on her PC under the running kernel, is accounted for in the new kernel (built-in or staged .ko)",
    "target": "host-pc",
-   "status": "SKIP-PENDING",
-   "reason": "runtime on her PC not yet confirmed",
-   "evidence": "no staged .ko with this name (may be built-in or renamed)"
+   "status": "PASS",
+   "reason": "built-in per modules.builtin",
+   "evidence": "kernel/sound/core/snd-hrtimer.ko"
   },
   {
    "id": "KHC-2518",
    "category": "host-pc-module",
    "title": "Module snd_hwdep, loaded on her PC under the running kernel, is accounted for in the new kernel (built-in or staged .ko)",
    "target": "host-pc",
-   "status": "SKIP-PENDING",
-   "reason": "runtime on her PC not yet confirmed",
-   "evidence": "staged .ko: lib/modules/7.3.7-natalie-pc/kernel/sound/core/snd-hwdep.ko"
+   "status": "PASS",
+   "reason": "loaded in live lsmod",
+   "evidence": "snd_hwdep              24576  2 snd_usb_audio,snd_hda_codec"
   },
   {
    "id": "KHC-2519",
    "category": "host-pc-module",
    "title": "Module snd_intel_dspcfg, loaded on her PC under the running kernel, is accounted for in the new kernel (built-in or staged .ko)",
    "target": "host-pc",
-   "status": "SKIP-PENDING",
-   "reason": "runtime on her PC not yet confirmed",
-   "evidence": "staged .ko: lib/modules/7.3.7-natalie-pc/kernel/sound/hda/core/snd-intel-dspcfg.ko"
+   "status": "PASS",
+   "reason": "loaded in live lsmod",
+   "evidence": "snd_intel_dspcfg       32768  4 snd_hda_intel,snd_sof,snd_sof_intel_hda_common,snd_sof_intel_hda_generic"
   },
   {
    "id": "KHC-2520",
    "category": "host-pc-module",
    "title": "Module snd_intel_sdw_acpi, loaded on her PC under the running kernel, is accounted for in the new kernel (built-in or staged .ko)",
    "target": "host-pc",
-   "status": "SKIP-PENDING",
-   "reason": "runtime on her PC not yet confirmed",
-   "evidence": "staged .ko: lib/modules/7.3.7-natalie-pc/kernel/sound/hda/core/snd-intel-sdw-acpi.ko"
+   "status": "PASS",
+   "reason": "available as .ko in /usr/lib/modules/7.3.7-natalie-pc",
+   "evidence": "/usr/lib/modules/7.3.7-natalie-pc/kernel/sound/hda/core/snd-intel-sdw-acpi.ko"
   },
   {
    "id": "KHC-2521",
    "category": "host-pc-module",
    "title": "Module snd_pcm, loaded on her PC under the running kernel, is accounted for in the new kernel (built-in or staged .ko)",
    "target": "host-pc",
-   "status": "SKIP-PENDING",
-   "reason": "runtime on her PC not yet confirmed",
-   "evidence": "staged .ko: lib/modules/7.3.7-natalie-pc/kernel/sound/core/snd-pcm.ko"
+   "status": "PASS",
+   "reason": "loaded in live lsmod",
+   "evidence": "snd_pcm               200704  13 snd_hda_intel,snd_usb_audio,snd_hda_codec,snd_sof,snd_soc_sdca,snd_sof_intel_hda_common,snd_compress,snd_sof_intel_hda_generic,snd_soc_core,snd_sof_utils,snd_hda_core"
   },
   {
    "id": "KHC-2522",
    "category": "host-pc-module",
    "title": "Module snd_pcm_dmaengine, loaded on her PC under the running kernel, is accounted for in the new kernel (built-in or staged .ko)",
    "target": "host-pc",
-   "status": "SKIP-PENDING",
-   "reason": "runtime on her PC not yet confirmed",
-   "evidence": "no staged .ko with this name (may be built-in or renamed)"
+   "status": "FAIL",
+   "reason": "module snd_pcm_dmaengine: not loaded in live lsmod, no .ko under /usr/lib/modules/7.3.7-natalie-pc, not in modules.builtin",
+   "evidence": "loaded=56 avail=94 builtin=313"
   },
   {
    "id": "KHC-2523",
    "category": "host-pc-module",
    "title": "Module snd_rawmidi, loaded on her PC under the running kernel, is accounted for in the new kernel (built-in or staged .ko)",
    "target": "host-pc",
-   "status": "SKIP-PENDING",
-   "reason": "runtime on her PC not yet confirmed",
-   "evidence": "staged .ko: lib/modules/7.3.7-natalie-pc/kernel/sound/core/snd-rawmidi.ko"
+   "status": "PASS",
+   "reason": "loaded in live lsmod",
+   "evidence": "snd_rawmidi            53248  2 snd_seq_midi,snd_usbmidi_lib"
   },
   {
    "id": "KHC-2524",
    "category": "host-pc-module",
    "title": "Module snd_seq, loaded on her PC under the running kernel, is accounted for in the new kernel (built-in or staged .ko)",
    "target": "host-pc",
-   "status": "SKIP-PENDING",
-   "reason": "runtime on her PC not yet confirmed",
-   "evidence": "no staged .ko with this name (may be built-in or renamed)"
+   "status": "PASS",
+   "reason": "built-in per modules.builtin",
+   "evidence": "kernel/sound/core/seq/snd-seq.ko"
   },
   {
    "id": "KHC-2525",
    "category": "host-pc-module",
    "title": "Module snd_seq_device, loaded on her PC under the running kernel, is accounted for in the new kernel (built-in or staged .ko)",
    "target": "host-pc",
-   "status": "SKIP-PENDING",
-   "reason": "runtime on her PC not yet confirmed",
-   "evidence": "no staged .ko with this name (may be built-in or renamed)"
+   "status": "PASS",
+   "reason": "built-in per modules.builtin",
+   "evidence": "kernel/sound/core/snd-seq-device.ko"
   },
   {
    "id": "KHC-2526",
    "category": "host-pc-module",
    "title": "Module snd_seq_dummy, loaded on her PC under the running kernel, is accounted for in the new kernel (built-in or staged .ko)",
    "target": "host-pc",
-   "status": "SKIP-PENDING",
-   "reason": "runtime on her PC not yet confirmed",
-   "evidence": "no staged .ko with this name (may be built-in or renamed)"
+   "status": "PASS",
+   "reason": "built-in per modules.builtin",
+   "evidence": "kernel/sound/core/seq/snd-seq-dummy.ko"
   },
   {
    "id": "KHC-2527",
    "category": "host-pc-module",
    "title": "Module snd_seq_midi, loaded on her PC under the running kernel, is accounted for in the new kernel (built-in or staged .ko)",
    "target": "host-pc",
-   "status": "SKIP-PENDING",
-   "reason": "runtime on her PC not yet confirmed",
-   "evidence": "staged .ko: lib/modules/7.3.7-natalie-pc/kernel/sound/core/seq/snd-seq-midi.ko"
+   "status": "PASS",
+   "reason": "loaded in live lsmod",
+   "evidence": "snd_seq_midi           12288  0"
   },
   {
    "id": "KHC-2528",
    "category": "host-pc-module",
    "title": "Module snd_seq_midi_event, loaded on her PC under the running kernel, is accounted for in the new kernel (built-in or staged .ko)",
    "target": "host-pc",
-   "status": "SKIP-PENDING",
-   "reason": "runtime on her PC not yet confirmed",
-   "evidence": "staged .ko: lib/modules/7.3.7-natalie-pc/kernel/sound/core/seq/snd-seq-midi-event.ko"
+   "status": "PASS",
+   "reason": "loaded in live lsmod",
+   "evidence": "snd_seq_midi_event     16384  1 snd_seq_midi"
   },
   {
    "id": "KHC-2529",
    "category": "host-pc-module",
    "title": "Module snd_soc_acpi, loaded on her PC under the running kernel, is accounted for in the new kernel (built-in or staged .ko)",
    "target": "host-pc",
-   "status": "SKIP-PENDING",
-   "reason": "runtime on her PC not yet confirmed",
-   "evidence": "staged .ko: lib/modules/7.3.7-natalie-pc/kernel/sound/soc/snd-soc-acpi.ko"
+   "status": "PASS",
+   "reason": "loaded in live lsmod",
+   "evidence": "snd_soc_acpi           12288  2 snd_soc_acpi_intel_match,snd_sof_intel_hda_generic"
   },
   {
    "id": "KHC-2530",
    "category": "host-pc-module",
    "title": "Module snd_soc_acpi_intel_match, loaded on her PC under the running kernel, is accounted for in the new kernel (built-in or staged .ko)",
    "target": "host-pc",
-   "status": "SKIP-PENDING",
-   "reason": "runtime on her PC not yet confirmed",
-   "evidence": "staged .ko: lib/modules/7.3.7-natalie-pc/kernel/sound/soc/intel/common/snd-soc-acpi-intel-match.ko"
+   "status": "PASS",
+   "reason": "loaded in live lsmod",
+   "evidence": "snd_soc_acpi_intel_match   139264  2 snd_sof_intel_hda_generic,snd_sof_pci_intel_cnl"
   },
   {
    "id": "KHC-2531",
    "category": "host-pc-module",
    "title": "Module snd_soc_acpi_intel_sdca_quirks, loaded on her PC under the running kernel, is accounted for in the new kernel (built-in or staged .ko)",
    "target": "host-pc",
-   "status": "SKIP-PENDING",
-   "reason": "runtime on her PC not yet confirmed",
-   "evidence": "staged .ko: lib/modules/7.3.7-natalie-pc/kernel/sound/soc/intel/common/snd-soc-acpi-intel-sdca-quirks.ko"
+   "status": "PASS",
+   "reason": "loaded in live lsmod",
+   "evidence": "snd_soc_acpi_intel_sdca_quirks    12288  1 snd_soc_acpi_intel_match"
   },
   {
    "id": "KHC-2532",
    "category": "host-pc-module",
    "title": "Module snd_soc_avs, loaded on her PC under the running kernel, is accounted for in the new kernel (built-in or staged .ko)",
    "target": "host-pc",
-   "status": "SKIP-PENDING",
-   "reason": "runtime on her PC not yet confirmed",
-   "evidence": "no staged .ko with this name (may be built-in or renamed)"
+   "status": "FAIL",
+   "reason": "module snd_soc_avs: not loaded in live lsmod, no .ko under /usr/lib/modules/7.3.7-natalie-pc, not in modules.builtin",
+   "evidence": "loaded=56 avail=94 builtin=313"
   },
   {
    "id": "KHC-2533",
    "category": "host-pc-module",
    "title": "Module snd_soc_core, loaded on her PC under the running kernel, is accounted for in the new kernel (built-in or staged .ko)",
    "target": "host-pc",
-   "status": "SKIP-PENDING",
-   "reason": "runtime on her PC not yet confirmed",
-   "evidence": "staged .ko: lib/modules/7.3.7-natalie-pc/kernel/sound/soc/snd-soc-core.ko"
+   "status": "PASS",
+   "reason": "loaded in live lsmod",
+   "evidence": "snd_soc_core          368640  2 snd_sof,snd_soc_sdca"
   },
   {
    "id": "KHC-2534",
    "category": "host-pc-module",
    "title": "Module snd_soc_hda_codec, loaded on her PC under the running kernel, is accounted for in the new kernel (built-in or staged .ko)",
    "target": "host-pc",
-   "status": "SKIP-PENDING",
-   "reason": "runtime on her PC not yet confirmed",
-   "evidence": "no staged .ko with this name (may be built-in or renamed)"
+   "status": "FAIL",
+   "reason": "module snd_soc_hda_codec: not loaded in live lsmod, no .ko under /usr/lib/modules/7.3.7-natalie-pc, not in modules.builtin",
+   "evidence": "loaded=56 avail=94 builtin=313"
   },
   {
    "id": "KHC-2535",
    "category": "host-pc-module",
    "title": "Module snd_soc_hdac_hda, loaded on her PC under the running kernel, is accounted for in the new kernel (built-in or staged .ko)",
    "target": "host-pc",
-   "status": "SKIP-PENDING",
-   "reason": "runtime on her PC not yet confirmed",
-   "evidence": "no staged .ko with this name (may be built-in or renamed)"
+   "status": "FAIL",
+   "reason": "module snd_soc_hdac_hda: not loaded in live lsmod, no .ko under /usr/lib/modules/7.3.7-natalie-pc, not in modules.builtin",
+   "evidence": "loaded=56 avail=94 builtin=313"
   },
   {
    "id": "KHC-2536",
    "category": "host-pc-module",
    "title": "Module snd_soc_sdca, loaded on her PC under the running kernel, is accounted for in the new kernel (built-in or staged .ko)",
    "target": "host-pc",
-   "status": "SKIP-PENDING",
-   "reason": "runtime on her PC not yet confirmed",
-   "evidence": "staged .ko: lib/modules/7.3.7-natalie-pc/kernel/sound/soc/sdca/snd-soc-sdca.ko"
+   "status": "PASS",
+   "reason": "loaded in live lsmod",
+   "evidence": "snd_soc_sdca          114688  1 snd_soc_acpi_intel_sdca_quirks"
   },
   {
    "id": "KHC-2537",
    "category": "host-pc-module",
    "title": "Module snd_soc_sdw_utils, loaded on her PC under the running kernel, is accounted for in the new kernel (built-in or staged .ko)",
    "target": "host-pc",
-   "status": "SKIP-PENDING",
-   "reason": "runtime on her PC not yet confirmed",
-   "evidence": "no staged .ko with this name (may be built-in or renamed)"
+   "status": "FAIL",
+   "reason": "module snd_soc_sdw_utils: not loaded in live lsmod, no .ko under /usr/lib/modules/7.3.7-natalie-pc, not in modules.builtin",
+   "evidence": "loaded=56 avail=94 builtin=313"
   },
   {
    "id": "KHC-2538",
    "category": "host-pc-module",
    "title": "Module snd_sof, loaded on her PC under the running kernel, is accounted for in the new kernel (built-in or staged .ko)",
    "target": "host-pc",
-   "status": "SKIP-PENDING",
-   "reason": "runtime on her PC not yet confirmed",
-   "evidence": "staged .ko: lib/modules/7.3.7-natalie-pc/kernel/sound/soc/sof/snd-sof.ko"
+   "status": "PASS",
+   "reason": "loaded in live lsmod",
+   "evidence": "snd_sof               352256  4 snd_sof_pci,snd_sof_intel_hda_common,snd_sof_intel_hda_generic,snd_sof_pci_intel_cnl"
   },
   {
    "id": "KHC-2539",
    "category": "host-pc-module",
    "title": "Module snd_sof_intel_hda, loaded on her PC under the running kernel, is accounted for in the new kernel (built-in or staged .ko)",
    "target": "host-pc",
-   "status": "SKIP-PENDING",
-   "reason": "runtime on her PC not yet confirmed",
-   "evidence": "no staged .ko with this name (may be built-in or renamed)"
+   "status": "FAIL",
+   "reason": "module snd_sof_intel_hda: not loaded in live lsmod, no .ko under /usr/lib/modules/7.3.7-natalie-pc, not in modules.builtin",
+   "evidence": "loaded=56 avail=94 builtin=313"
   },
   {
    "id": "KHC-2540",
    "category": "host-pc-module",
    "title": "Module snd_sof_intel_hda_common, loaded on her PC under the running kernel, is accounted for in the new kernel (built-in or staged .ko)",
    "target": "host-pc",
-   "status": "SKIP-PENDING",
-   "reason": "runtime on her PC not yet confirmed",
-   "evidence": "staged .ko: lib/modules/7.3.7-natalie-pc/kernel/sound/soc/sof/intel/snd-sof-intel-hda-common.ko"
+   "status": "PASS",
+   "reason": "loaded in live lsmod",
+   "evidence": "snd_sof_intel_hda_common   151552  2 snd_sof_intel_hda_generic,snd_sof_pci_intel_cnl"
   },
   {
    "id": "KHC-2541",
    "category": "host-pc-module",
    "title": "Module snd_sof_intel_hda_generic, loaded on her PC under the running kernel, is accounted for in the new kernel (built-in or staged .ko)",
    "target": "host-pc",
-   "status": "SKIP-PENDING",
-   "reason": "runtime on her PC not yet confirmed",
-   "evidence": "staged .ko: lib/modules/7.3.7-natalie-pc/kernel/sound/soc/sof/intel/snd-sof-intel-hda-generic.ko"
+   "status": "PASS",
+   "reason": "loaded in live lsmod",
+   "evidence": "snd_sof_intel_hda_generic    24576  1 snd_sof_pci_intel_cnl"
   },
   {
    "id": "KHC-2542",
    "category": "host-pc-module",
    "title": "Module snd_sof_intel_hda_mlink, loaded on her PC under the running kernel, is accounted for in the new kernel (built-in or staged .ko)",
    "target": "host-pc",
-   "status": "SKIP-PENDING",
-   "reason": "runtime on her PC not yet confirmed",
-   "evidence": "no staged .ko with this name (may be built-in or renamed)"
+   "status": "FAIL",
+   "reason": "module snd_sof_intel_hda_mlink: not loaded in live lsmod, no .ko under /usr/lib/modules/7.3.7-natalie-pc, not in modules.builtin",
+   "evidence": "loaded=56 avail=94 builtin=313"
   },
   {
    "id": "KHC-2543",
    "category": "host-pc-module",
    "title": "Module snd_sof_intel_hda_sdw_bpt, loaded on her PC under the running kernel, is accounted for in the new kernel (built-in or staged .ko)",
    "target": "host-pc",
-   "status": "SKIP-PENDING",
-   "reason": "runtime on her PC not yet confirmed",
-   "evidence": "no staged .ko with this name (may be built-in or renamed)"
+   "status": "FAIL",
+   "reason": "module snd_sof_intel_hda_sdw_bpt: not loaded in live lsmod, no .ko under /usr/lib/modules/7.3.7-natalie-pc, not in modules.builtin",
+   "evidence": "loaded=56 avail=94 builtin=313"
   },
   {
    "id": "KHC-2544",
    "category": "host-pc-module",
    "title": "Module snd_sof_pci, loaded on her PC under the running kernel, is accounted for in the new kernel (built-in or staged .ko)",
    "target": "host-pc",
-   "status": "SKIP-PENDING",
-   "reason": "runtime on her PC not yet confirmed",
-   "evidence": "staged .ko: lib/modules/7.3.7-natalie-pc/kernel/sound/soc/sof/snd-sof-pci.ko"
+   "status": "PASS",
+   "reason": "loaded in live lsmod",
+   "evidence": "snd_sof_pci            20480  2 snd_sof_intel_hda_generic,snd_sof_pci_intel_cnl"
   },
   {
    "id": "KHC-2545",
    "category": "host-pc-module",
    "title": "Module snd_sof_pci_intel_cnl, loaded on her PC under the running kernel, is accounted for in the new kernel (built-in or staged .ko)",
    "target": "host-pc",
-   "status": "SKIP-PENDING",
-   "reason": "runtime on her PC not yet confirmed",
-   "evidence": "staged .ko: lib/modules/7.3.7-natalie-pc/kernel/sound/soc/sof/intel/snd-sof-pci-intel-cnl.ko"
+   "status": "PASS",
+   "reason": "loaded in live lsmod",
+   "evidence": "snd_sof_pci_intel_cnl    20480  0"
   },
   {
    "id": "KHC-2546",
    "category": "host-pc-module",
    "title": "Module snd_sof_utils, loaded on her PC under the running kernel, is accounted for in the new kernel (built-in or staged .ko)",
    "target": "host-pc",
-   "status": "SKIP-PENDING",
-   "reason": "runtime on her PC not yet confirmed",
-   "evidence": "staged .ko: lib/modules/7.3.7-natalie-pc/kernel/sound/soc/sof/snd-sof-utils.ko"
+   "status": "PASS",
+   "reason": "loaded in live lsmod",
+   "evidence": "snd_sof_utils          12288  1 snd_sof"
   },
   {
    "id": "KHC-2547",
    "category": "host-pc-module",
    "title": "Module snd_sof_xtensa_dsp, loaded on her PC under the running kernel, is accounted for in the new kernel (built-in or staged .ko)",
    "target": "host-pc",
-   "status": "SKIP-PENDING",
-   "reason": "runtime on her PC not yet confirmed",
-   "evidence": "staged .ko: lib/modules/7.3.7-natalie-pc/kernel/sound/soc/sof/xtensa/snd-sof-xtensa-dsp.ko"
+   "status": "PASS",
+   "reason": "loaded in live lsmod",
+   "evidence": "snd_sof_xtensa_dsp     12288  1 snd_sof_intel_hda_generic"
   },
   {
    "id": "KHC-2548",
    "category": "host-pc-module",
    "title": "Module snd_timer, loaded on her PC under the running kernel, is accounted for in the new kernel (built-in or staged .ko)",
    "target": "host-pc",
-   "status": "SKIP-PENDING",
-   "reason": "runtime on her PC not yet confirmed",
-   "evidence": "no staged .ko with this name (may be built-in or renamed)"
+   "status": "PASS",
+   "reason": "built-in per modules.builtin",
+   "evidence": "kernel/sound/core/snd-timer.ko"
   },
   {
    "id": "KHC-2549",
    "category": "host-pc-module",
    "title": "Module snd_ump, loaded on her PC under the running kernel, is accounted for in the new kernel (built-in or staged .ko)",
    "target": "host-pc",
-   "status": "SKIP-PENDING",
-   "reason": "runtime on her PC not yet confirmed",
-   "evidence": "no staged .ko with this name (may be built-in or renamed)"
+   "status": "FAIL",
+   "reason": "module snd_ump: not loaded in live lsmod, no .ko under /usr/lib/modules/7.3.7-natalie-pc, not in modules.builtin",
+   "evidence": "loaded=56 avail=94 builtin=313"
   },
   {
    "id": "KHC-2550",
    "category": "host-pc-module",
    "title": "Module snd_usb_audio, loaded on her PC under the running kernel, is accounted for in the new kernel (built-in or staged .ko)",
    "target": "host-pc",
-   "status": "SKIP-PENDING",
-   "reason": "runtime on her PC not yet confirmed",
-   "evidence": "staged .ko: lib/modules/7.3.7-natalie-pc/kernel/sound/usb/snd-usb-audio.ko"
+   "status": "PASS",
+   "reason": "loaded in live lsmod",
+   "evidence": "snd_usb_audio         585728  3"
   },
   {
    "id": "KHC-2551",
    "category": "host-pc-module",
    "title": "Module snd_usbmidi_lib, loaded on her PC under the running kernel, is accounted for in the new kernel (built-in or staged .ko)",
    "target": "host-pc",
-   "status": "SKIP-PENDING",
-   "reason": "runtime on her PC not yet confirmed",
-   "evidence": "staged .ko: lib/modules/7.3.7-natalie-pc/kernel/sound/usb/snd-usbmidi-lib.ko"
+   "status": "PASS",
+   "reason": "loaded in live lsmod",
+   "evidence": "snd_usbmidi_lib        45056  1 snd_usb_audio"
   },
   {
    "id": "KHC-2552",
    "category": "host-pc-module",
    "title": "Module soundcore, loaded on her PC under the running kernel, is accounted for in the new kernel (built-in or staged .ko)",
    "target": "host-pc",
-   "status": "SKIP-PENDING",
-   "reason": "runtime on her PC not yet confirmed",
-   "evidence": "no staged .ko with this name (may be built-in or renamed)"
+   "status": "PASS",
+   "reason": "built-in per modules.builtin",
+   "evidence": "kernel/sound/soundcore.ko"
   },
   {
    "id": "KHC-2553",
    "category": "host-pc-module",
    "title": "Module soundwire_bus, loaded on her PC under the running kernel, is accounted for in the new kernel (built-in or staged .ko)",
    "target": "host-pc",
-   "status": "SKIP-PENDING",
-   "reason": "runtime on her PC not yet confirmed",
-   "evidence": "no staged .ko with this name (may be built-in or renamed)"
+   "status": "FAIL",
+   "reason": "module soundwire_bus: not loaded in live lsmod, no .ko under /usr/lib/modules/7.3.7-natalie-pc, not in modules.builtin",
+   "evidence": "loaded=56 avail=94 builtin=313"
   },
   {
    "id": "KHC-2554",
    "category": "host-pc-module",
    "title": "Module soundwire_cadence, loaded on her PC under the running kernel, is accounted for in the new kernel (built-in or staged .ko)",
    "target": "host-pc",
-   "status": "SKIP-PENDING",
-   "reason": "runtime on her PC not yet confirmed",
-   "evidence": "no staged .ko with this name (may be built-in or renamed)"
+   "status": "FAIL",
+   "reason": "module soundwire_cadence: not loaded in live lsmod, no .ko under /usr/lib/modules/7.3.7-natalie-pc, not in modules.builtin",
+   "evidence": "loaded=56 avail=94 builtin=313"
   },
   {
    "id": "KHC-2555",
    "category": "host-pc-module",
    "title": "Module soundwire_generic_allocation, loaded on her PC under the running kernel, is accounted for in the new kernel (built-in or staged .ko)",
    "target": "host-pc",
-   "status": "SKIP-PENDING",
-   "reason": "runtime on her PC not yet confirmed",
-   "evidence": "no staged .ko with this name (may be built-in or renamed)"
+   "status": "FAIL",
+   "reason": "module soundwire_generic_allocation: not loaded in live lsmod, no .ko under /usr/lib/modules/7.3.7-natalie-pc, not in modules.builtin",
+   "evidence": "loaded=56 avail=94 builtin=313"
   },
   {
    "id": "KHC-2556",
    "category": "host-pc-module",
    "title": "Module soundwire_intel, loaded on her PC under the running kernel, is accounted for in the new kernel (built-in or staged .ko)",
    "target": "host-pc",
-   "status": "SKIP-PENDING",
-   "reason": "runtime on her PC not yet confirmed",
-   "evidence": "no staged .ko with this name (may be built-in or renamed)"
+   "status": "FAIL",
+   "reason": "module soundwire_intel: not loaded in live lsmod, no .ko under /usr/lib/modules/7.3.7-natalie-pc, not in modules.builtin",
+   "evidence": "loaded=56 avail=94 builtin=313"
   },
   {
    "id": "KHC-2557",
    "category": "host-pc-module",
    "title": "Module sparse_keymap, loaded on her PC under the running kernel, is accounted for in the new kernel (built-in or staged .ko)",
    "target": "host-pc",
-   "status": "SKIP-PENDING",
-   "reason": "runtime on her PC not yet confirmed",
-   "evidence": "no staged .ko with this name (may be built-in or renamed)"
+   "status": "PASS",
+   "reason": "built-in per modules.builtin",
+   "evidence": "kernel/drivers/input/sparse-keymap.ko"
   },
   {
    "id": "KHC-2558",
    "category": "host-pc-module",
    "title": "Module spi_intel, loaded on her PC under the running kernel, is accounted for in the new kernel (built-in or staged .ko)",
    "target": "host-pc",
-   "status": "SKIP-PENDING",
-   "reason": "runtime on her PC not yet confirmed",
-   "evidence": "no staged .ko with this name (may be built-in or renamed)"
+   "status": "FAIL",
+   "reason": "module spi_intel: not loaded in live lsmod, no .ko under /usr/lib/modules/7.3.7-natalie-pc, not in modules.builtin",
+   "evidence": "loaded=56 avail=94 builtin=313"
   },
   {
    "id": "KHC-2559",
    "category": "host-pc-module",
    "title": "Module spi_intel_pci, loaded on her PC under the running kernel, is accounted for in the new kernel (built-in or staged .ko)",
    "target": "host-pc",
-   "status": "SKIP-PENDING",
-   "reason": "runtime on her PC not yet confirmed",
-   "evidence": "no staged .ko with this name (may be built-in or renamed)"
+   "status": "FAIL",
+   "reason": "module spi_intel_pci: not loaded in live lsmod, no .ko under /usr/lib/modules/7.3.7-natalie-pc, not in modules.builtin",
+   "evidence": "loaded=56 avail=94 builtin=313"
   },
   {
    "id": "KHC-2560",
    "category": "host-pc-module",
    "title": "Module spi_nor, loaded on her PC under the running kernel, is accounted for in the new kernel (built-in or staged .ko)",
    "target": "host-pc",
-   "status": "SKIP-PENDING",
-   "reason": "runtime on her PC not yet confirmed",
-   "evidence": "no staged .ko with this name (may be built-in or renamed)"
+   "status": "FAIL",
+   "reason": "module spi_nor: not loaded in live lsmod, no .ko under /usr/lib/modules/7.3.7-natalie-pc, not in modules.builtin",
+   "evidence": "loaded=56 avail=94 builtin=313"
   },
   {
    "id": "KHC-2561",
    "category": "host-pc-module",
    "title": "Module squashfs, loaded on her PC under the running kernel, is accounted for in the new kernel (built-in or staged .ko)",
    "target": "host-pc",
-   "status": "SKIP-PENDING",
-   "reason": "runtime on her PC not yet confirmed",
-   "evidence": "no staged .ko with this name (may be built-in or renamed)"
+   "status": "PASS",
+   "reason": "built-in per modules.builtin",
+   "evidence": "kernel/fs/squashfs/squashfs.ko"
   },
   {
    "id": "KHC-2562",
    "category": "host-pc-module",
    "title": "Module stp, loaded on her PC under the running kernel, is accounted for in the new kernel (built-in or staged .ko)",
    "target": "host-pc",
-   "status": "SKIP-PENDING",
-   "reason": "runtime on her PC not yet confirmed",
-   "evidence": "staged .ko: lib/modules/7.3.7-natalie-pc/kernel/net/802/stp.ko"
+   "status": "PASS",
+   "reason": "available as .ko in /usr/lib/modules/7.3.7-natalie-pc",
+   "evidence": "/usr/lib/modules/7.3.7-natalie-pc/kernel/net/802/stp.ko"
   },
   {
    "id": "KHC-2563",
    "category": "host-pc-module",
    "title": "Module ttm, loaded on her PC under the running kernel, is accounted for in the new kernel (built-in or staged .ko)",
    "target": "host-pc",
-   "status": "SKIP-PENDING",
-   "reason": "runtime on her PC not yet confirmed",
-   "evidence": "no staged .ko with this name (may be built-in or renamed)"
+   "status": "PASS",
+   "reason": "built-in per modules.builtin",
+   "evidence": "kernel/drivers/gpu/drm/ttm/ttm.ko"
   },
   {
    "id": "KHC-2564",
    "category": "host-pc-module",
    "title": "Module tun, loaded on her PC under the running kernel, is accounted for in the new kernel (built-in or staged .ko)",
    "target": "host-pc",
-   "status": "SKIP-PENDING",
-   "reason": "runtime on her PC not yet confirmed",
-   "evidence": "staged .ko: lib/modules/7.3.7-natalie-pc/kernel/drivers/net/tun.ko"
+   "status": "PASS",
+   "reason": "loaded in live lsmod",
+   "evidence": "tun                    73728  2"
   },
   {
    "id": "KHC-2565",
    "category": "host-pc-module",
    "title": "Module uvc, loaded on her PC under the running kernel, is accounted for in the new kernel (built-in or staged .ko)",
    "target": "host-pc",
-   "status": "SKIP-PENDING",
-   "reason": "runtime on her PC not yet confirmed",
-   "evidence": "staged .ko: lib/modules/7.3.7-natalie-pc/kernel/drivers/media/common/uvc.ko"
+   "status": "PASS",
+   "reason": "loaded in live lsmod",
+   "evidence": "uvc                    12288  1 uvcvideo"
   },
   {
    "id": "KHC-2566",
    "category": "host-pc-module",
    "title": "Module uvcvideo, loaded on her PC under the running kernel, is accounted for in the new kernel (built-in or staged .ko)",
    "target": "host-pc",
-   "status": "SKIP-PENDING",
-   "reason": "runtime on her PC not yet confirmed",
-   "evidence": "staged .ko: lib/modules/7.3.7-natalie-pc/kernel/drivers/media/usb/uvc/uvcvideo.ko"
+   "status": "PASS",
+   "reason": "loaded in live lsmod",
+   "evidence": "uvcvideo              147456  0"
   },
   {
    "id": "KHC-2567",
    "category": "host-pc-module",
    "title": "Module v4l2loopback, loaded on her PC under the running kernel, is accounted for in the new kernel (built-in or staged .ko)",
    "target": "host-pc",
-   "status": "SKIP-PENDING",
-   "reason": "runtime on her PC not yet confirmed",
-   "evidence": "no staged .ko with this name (may be built-in or renamed)"
+   "status": "FAIL",
+   "reason": "module v4l2loopback: not loaded in live lsmod, no .ko under /usr/lib/modules/7.3.7-natalie-pc, not in modules.builtin",
+   "evidence": "loaded=56 avail=94 builtin=313"
   },
   {
    "id": "KHC-2568",
    "category": "host-pc-module",
    "title": "Module vfat, loaded on her PC under the running kernel, is accounted for in the new kernel (built-in or staged .ko)",
    "target": "host-pc",
-   "status": "SKIP-PENDING",
-   "reason": "runtime on her PC not yet confirmed",
-   "evidence": "no staged .ko with this name (may be built-in or renamed)"
+   "status": "PASS",
+   "reason": "built-in per modules.builtin",
+   "evidence": "kernel/fs/fat/vfat.ko"
   },
   {
    "id": "KHC-2569",
    "category": "host-pc-module",
    "title": "Module vhost, loaded on her PC under the running kernel, is accounted for in the new kernel (built-in or staged .ko)",
    "target": "host-pc",
-   "status": "SKIP-PENDING",
-   "reason": "runtime on her PC not yet confirmed",
-   "evidence": "no staged .ko with this name (may be built-in or renamed)"
+   "status": "FAIL",
+   "reason": "module vhost: not loaded in live lsmod, no .ko under /usr/lib/modules/7.3.7-natalie-pc, not in modules.builtin",
+   "evidence": "loaded=56 avail=94 builtin=313"
   },
   {
    "id": "KHC-2570",
    "category": "host-pc-module",
    "title": "Module vhost_iotlb, loaded on her PC under the running kernel, is accounted for in the new kernel (built-in or staged .ko)",
    "target": "host-pc",
-   "status": "SKIP-PENDING",
-   "reason": "runtime on her PC not yet confirmed",
-   "evidence": "no staged .ko with this name (may be built-in or renamed)"
+   "status": "FAIL",
+   "reason": "module vhost_iotlb: not loaded in live lsmod, no .ko under /usr/lib/modules/7.3.7-natalie-pc, not in modules.builtin",
+   "evidence": "loaded=56 avail=94 builtin=313"
   },
   {
    "id": "KHC-2571",
    "category": "host-pc-module",
    "title": "Module vhost_vsock, loaded on her PC under the running kernel, is accounted for in the new kernel (built-in or staged .ko)",
    "target": "host-pc",
-   "status": "SKIP-PENDING",
-   "reason": "runtime on her PC not yet confirmed",
-   "evidence": "no staged .ko with this name (may be built-in or renamed)"
+   "status": "FAIL",
+   "reason": "module vhost_vsock: not loaded in live lsmod, no .ko under /usr/lib/modules/7.3.7-natalie-pc, not in modules.builtin",
+   "evidence": "loaded=56 avail=94 builtin=313"
   },
   {
    "id": "KHC-2572",
    "category": "host-pc-module",
    "title": "Module video, loaded on her PC under the running kernel, is accounted for in the new kernel (built-in or staged .ko)",
    "target": "host-pc",
-   "status": "SKIP-PENDING",
-   "reason": "runtime on her PC not yet confirmed",
-   "evidence": "no staged .ko with this name (may be built-in or renamed)"
+   "status": "PASS",
+   "reason": "built-in per modules.builtin",
+   "evidence": "kernel/drivers/acpi/video.ko"
   },
   {
    "id": "KHC-2573",
    "category": "host-pc-module",
    "title": "Module videobuf2_common, loaded on her PC under the running kernel, is accounted for in the new kernel (built-in or staged .ko)",
    "target": "host-pc",
-   "status": "SKIP-PENDING",
-   "reason": "runtime on her PC not yet confirmed",
-   "evidence": "staged .ko: lib/modules/7.3.7-natalie-pc/kernel/drivers/media/common/videobuf2/videobuf2-common.ko"
+   "status": "PASS",
+   "reason": "loaded in live lsmod",
+   "evidence": "videobuf2_common       77824  4 videobuf2_vmalloc,videobuf2_v4l2,uvcvideo,videobuf2_memops"
   },
   {
    "id": "KHC-2574",
    "category": "host-pc-module",
    "title": "Module videobuf2_memops, loaded on her PC under the running kernel, is accounted for in the new kernel (built-in or staged .ko)",
    "target": "host-pc",
-   "status": "SKIP-PENDING",
-   "reason": "runtime on her PC not yet confirmed",
-   "evidence": "staged .ko: lib/modules/7.3.7-natalie-pc/kernel/drivers/media/common/videobuf2/videobuf2-memops.ko"
+   "status": "PASS",
+   "reason": "loaded in live lsmod",
+   "evidence": "videobuf2_memops       12288  1 videobuf2_vmalloc"
   },
   {
    "id": "KHC-2575",
    "category": "host-pc-module",
    "title": "Module videobuf2_v4l2, loaded on her PC under the running kernel, is accounted for in the new kernel (built-in or staged .ko)",
    "target": "host-pc",
-   "status": "SKIP-PENDING",
-   "reason": "runtime on her PC not yet confirmed",
-   "evidence": "staged .ko: lib/modules/7.3.7-natalie-pc/kernel/drivers/media/common/videobuf2/videobuf2-v4l2.ko"
+   "status": "PASS",
+   "reason": "loaded in live lsmod",
+   "evidence": "videobuf2_v4l2         36864  1 uvcvideo"
   },
   {
    "id": "KHC-2576",
    "category": "host-pc-module",
    "title": "Module videobuf2_vmalloc, loaded on her PC under the running kernel, is accounted for in the new kernel (built-in or staged .ko)",
    "target": "host-pc",
-   "status": "SKIP-PENDING",
-   "reason": "runtime on her PC not yet confirmed",
-   "evidence": "staged .ko: lib/modules/7.3.7-natalie-pc/kernel/drivers/media/common/videobuf2/videobuf2-vmalloc.ko"
+   "status": "PASS",
+   "reason": "loaded in live lsmod",
+   "evidence": "videobuf2_vmalloc      16384  1 uvcvideo"
   },
   {
    "id": "KHC-2577",
    "category": "host-pc-module",
    "title": "Module videodev, loaded on her PC under the running kernel, is accounted for in the new kernel (built-in or staged .ko)",
    "target": "host-pc",
-   "status": "SKIP-PENDING",
-   "reason": "runtime on her PC not yet confirmed",
-   "evidence": "staged .ko: lib/modules/7.3.7-natalie-pc/kernel/drivers/media/v4l2-core/videodev.ko"
+   "status": "PASS",
+   "reason": "loaded in live lsmod",
+   "evidence": "videodev              376832  2 videobuf2_v4l2,uvcvideo"
   },
   {
    "id": "KHC-2578",
    "category": "host-pc-module",
    "title": "Module vmd, loaded on her PC under the running kernel, is accounted for in the new kernel (built-in or staged .ko)",
    "target": "host-pc",
-   "status": "SKIP-PENDING",
-   "reason": "runtime on her PC not yet confirmed",
-   "evidence": "no staged .ko with this name (may be built-in or renamed)"
+   "status": "FAIL",
+   "reason": "module vmd: not loaded in live lsmod, no .ko under /usr/lib/modules/7.3.7-natalie-pc, not in modules.builtin",
+   "evidence": "loaded=56 avail=94 builtin=313"
   },
   {
    "id": "KHC-2579",
    "category": "host-pc-module",
    "title": "Module vmw_vsock_virtio_transport_common, loaded on her PC under the running kernel, is accounted for in the new kernel (built-in or staged .ko)",
    "target": "host-pc",
-   "status": "SKIP-PENDING",
-   "reason": "runtime on her PC not yet confirmed",
-   "evidence": "no staged .ko with this name (may be built-in or renamed)"
+   "status": "FAIL",
+   "reason": "module vmw_vsock_virtio_transport_common: not loaded in live lsmod, no .ko under /usr/lib/modules/7.3.7-natalie-pc, not in modules.builtin",
+   "evidence": "loaded=56 avail=94 builtin=313"
   },
   {
    "id": "KHC-2580",
    "category": "host-pc-module",
    "title": "Module vsock, loaded on her PC under the running kernel, is accounted for in the new kernel (built-in or staged .ko)",
    "target": "host-pc",
-   "status": "SKIP-PENDING",
-   "reason": "runtime on her PC not yet confirmed",
-   "evidence": "no staged .ko with this name (may be built-in or renamed)"
+   "status": "FAIL",
+   "reason": "module vsock: not loaded in live lsmod, no .ko under /usr/lib/modules/7.3.7-natalie-pc, not in modules.builtin",
+   "evidence": "loaded=56 avail=94 builtin=313"
   },
   {
    "id": "KHC-2581",
    "category": "host-pc-module",
    "title": "Module wmi, loaded on her PC under the running kernel, is accounted for in the new kernel (built-in or staged .ko)",
    "target": "host-pc",
-   "status": "SKIP-PENDING",
-   "reason": "runtime on her PC not yet confirmed",
-   "evidence": "no staged .ko with this name (may be built-in or renamed)"
+   "status": "PASS",
+   "reason": "built-in per modules.builtin",
+   "evidence": "kernel/drivers/platform/wmi/wmi.ko"
   },
   {
    "id": "KHC-2582",
    "category": "host-pc-module",
    "title": "Module wmi_bmof, loaded on her PC under the running kernel, is accounted for in the new kernel (built-in or staged .ko)",
    "target": "host-pc",
-   "status": "SKIP-PENDING",
-   "reason": "runtime on her PC not yet confirmed",
-   "evidence": "no staged .ko with this name (may be built-in or renamed)"
+   "status": "PASS",
+   "reason": "built-in per modules.builtin",
+   "evidence": "kernel/drivers/platform/x86/wmi-bmof.ko"
   },
   {
    "id": "KHC-2583",
    "category": "host-pc-module",
    "title": "Module x86_pkg_temp_thermal, loaded on her PC under the running kernel, is accounted for in the new kernel (built-in or staged .ko)",
    "target": "host-pc",
-   "status": "SKIP-PENDING",
-   "reason": "runtime on her PC not yet confirmed",
-   "evidence": "staged .ko: lib/modules/7.3.7-natalie-pc/kernel/drivers/thermal/intel/x86_pkg_temp_thermal.ko"
+   "status": "PASS",
+   "reason": "loaded in live lsmod",
+   "evidence": "x86_pkg_temp_thermal    16384  0"
   },
   {
    "id": "KHC-2584",
    "category": "host-pc-module",
    "title": "Module x_tables, loaded on her PC under the running kernel, is accounted for in the new kernel (built-in or staged .ko)",
    "target": "host-pc",
-   "status": "SKIP-PENDING",
-   "reason": "runtime on her PC not yet confirmed",
-   "evidence": "no staged .ko with this name (may be built-in or renamed)"
+   "status": "PASS",
+   "reason": "built-in per modules.builtin",
+   "evidence": "kernel/net/netfilter/x_tables.ko"
   },
   {
    "id": "KHC-2585",
    "category": "host-pc-module",
    "title": "Module xfrm_algo, loaded on her PC under the running kernel, is accounted for in the new kernel (built-in or staged .ko)",
    "target": "host-pc",
-   "status": "SKIP-PENDING",
-   "reason": "runtime on her PC not yet confirmed",
-   "evidence": "no staged .ko with this name (may be built-in or renamed)"
+   "status": "PASS",
+   "reason": "built-in per modules.builtin",
+   "evidence": "kernel/net/xfrm/xfrm_algo.ko"
   },
   {
    "id": "KHC-2586",
    "category": "host-pc-module",
    "title": "Module xfrm_user, loaded on her PC under the running kernel, is accounted for in the new kernel (built-in or staged .ko)",
    "target": "host-pc",
-   "status": "SKIP-PENDING",
-   "reason": "runtime on her PC not yet confirmed",
-   "evidence": "no staged .ko with this name (may be built-in or renamed)"
+   "status": "PASS",
+   "reason": "built-in per modules.builtin",
+   "evidence": "kernel/net/xfrm/xfrm_user.ko"
   },
   {
    "id": "KHC-2587",
    "category": "host-pc-module",
    "title": "Module xt_MASQUERADE, loaded on her PC under the running kernel, is accounted for in the new kernel (built-in or staged .ko)",
    "target": "host-pc",
-   "status": "SKIP-PENDING",
-   "reason": "runtime on her PC not yet confirmed",
-   "evidence": "staged .ko: lib/modules/7.3.7-natalie-pc/kernel/net/netfilter/xt_MASQUERADE.ko"
+   "status": "PASS",
+   "reason": "available as .ko in /usr/lib/modules/7.3.7-natalie-pc",
+   "evidence": "/usr/lib/modules/7.3.7-natalie-pc/kernel/net/netfilter/xt_MASQUERADE.ko"
   },
   {
    "id": "KHC-2588",
    "category": "host-pc-module",
    "title": "Module xt_addrtype, loaded on her PC under the running kernel, is accounted for in the new kernel (built-in or staged .ko)",
    "target": "host-pc",
-   "status": "SKIP-PENDING",
-   "reason": "runtime on her PC not yet confirmed",
-   "evidence": "staged .ko: lib/modules/7.3.7-natalie-pc/kernel/net/netfilter/xt_addrtype.ko"
+   "status": "PASS",
+   "reason": "available as .ko in /usr/lib/modules/7.3.7-natalie-pc",
+   "evidence": "/usr/lib/modules/7.3.7-natalie-pc/kernel/net/netfilter/xt_addrtype.ko"
   },
   {
    "id": "KHC-2589",
    "category": "host-pc-module",
    "title": "Module xt_connmark, loaded on her PC under the running kernel, is accounted for in the new kernel (built-in or staged .ko)",
    "target": "host-pc",
-   "status": "SKIP-PENDING",
-   "reason": "runtime on her PC not yet confirmed",
-   "evidence": "no staged .ko with this name (may be built-in or renamed)"
+   "status": "FAIL",
+   "reason": "module xt_connmark: not loaded in live lsmod, no .ko under /usr/lib/modules/7.3.7-natalie-pc, not in modules.builtin",
+   "evidence": "loaded=56 avail=94 builtin=313"
   },
   {
    "id": "KHC-2590",
    "category": "host-pc-module",
    "title": "Module xt_conntrack, loaded on her PC under the running kernel, is accounted for in the new kernel (built-in or staged .ko)",
    "target": "host-pc",
-   "status": "SKIP-PENDING",
-   "reason": "runtime on her PC not yet confirmed",
-   "evidence": "no staged .ko with this name (may be built-in or renamed)"
+   "status": "PASS",
+   "reason": "built-in per modules.builtin",
+   "evidence": "kernel/net/netfilter/xt_conntrack.ko"
   },
   {
    "id": "KHC-2591",
    "category": "host-pc-module",
    "title": "Module xt_mark, loaded on her PC under the running kernel, is accounted for in the new kernel (built-in or staged .ko)",
    "target": "host-pc",
-   "status": "SKIP-PENDING",
-   "reason": "runtime on her PC not yet confirmed",
-   "evidence": "staged .ko: lib/modules/7.3.7-natalie-pc/kernel/net/netfilter/xt_mark.ko"
+   "status": "PASS",
+   "reason": "available as .ko in /usr/lib/modules/7.3.7-natalie-pc",
+   "evidence": "/usr/lib/modules/7.3.7-natalie-pc/kernel/net/netfilter/xt_mark.ko"
   },
   {
    "id": "KHC-2592",
    "category": "host-pc-module",
    "title": "Module xt_set, loaded on her PC under the running kernel, is accounted for in the new kernel (built-in or staged .ko)",
    "target": "host-pc",
-   "status": "SKIP-PENDING",
-   "reason": "runtime on her PC not yet confirmed",
-   "evidence": "no staged .ko with this name (may be built-in or renamed)"
+   "status": "FAIL",
+   "reason": "module xt_set: not loaded in live lsmod, no .ko under /usr/lib/modules/7.3.7-natalie-pc, not in modules.builtin",
+   "evidence": "loaded=56 avail=94 builtin=313"
   },
   {
    "id": "KHC-2593",
    "category": "host-pc-module",
    "title": "Module xt_tcpudp, loaded on her PC under the running kernel, is accounted for in the new kernel (built-in or staged .ko)",
    "target": "host-pc",
-   "status": "SKIP-PENDING",
-   "reason": "runtime on her PC not yet confirmed",
-   "evidence": "no staged .ko with this name (may be built-in or renamed)"
+   "status": "PASS",
+   "reason": "built-in per modules.builtin",
+   "evidence": "kernel/net/netfilter/xt_tcpudp.ko"
   },
   {
    "id": "KHC-2594",
    "category": "host-pc-module",
    "title": "Module zram, loaded on her PC under the running kernel, is accounted for in the new kernel (built-in or staged .ko)",
    "target": "host-pc",
-   "status": "SKIP-PENDING",
-   "reason": "runtime on her PC not yet confirmed",
-   "evidence": "staged .ko: lib/modules/7.3.7-natalie-pc/kernel/drivers/block/zram/zram.ko"
+   "status": "PASS",
+   "reason": "loaded in live lsmod",
+   "evidence": "zram                   36864  1"
   },
   {
    "id": "KHC-2595",
    "category": "host-pc-device",
    "title": "PCI device on her PC is supported by the new kernel: 00:00.0 Host bridge [0600]: Intel Corporation Comet Lake-U v1 4c Host Bridge/DRAM Controller [8086:9b61] (rev 0c)",
    "target": "host-pc",
-   "status": "SKIP-PENDING",
-   "reason": "runtime on her PC not yet confirmed",
-   "evidence": "device recorded in PC inventory (lspci/lsusb collected via visible terminal)"
+   "status": "PASS",
+   "reason": "present in live lspci at 00:00.0 with ID 8086:9b61",
+   "evidence": "00:00.0 Host bridge [0600]: Intel Corporation Comet Lake-U v1 4c Host Bridge/DRAM Controller [8086:9b61] (rev 0c)"
   },
   {
    "id": "KHC-2596",
    "category": "host-pc-device",
    "title": "PCI device on her PC is supported by the new kernel: 00:02.0 VGA compatible controller [0300]: Intel Corporation CometLake-U GT2 [UHD Graphics] [8086:9b41] (rev 02)",
    "target": "host-pc",
-   "status": "SKIP-PENDING",
-   "reason": "runtime on her PC not yet confirmed",
-   "evidence": "device recorded in PC inventory (lspci/lsusb collected via visible terminal)"
+   "status": "PASS",
+   "reason": "present in live lspci at 00:02.0 with ID 8086:9b41",
+   "evidence": "00:02.0 VGA compatible controller [0300]: Intel Corporation CometLake-U GT2 [UHD Graphics] [8086:9b41] (rev 02)"
   },
   {
    "id": "KHC-2597",
    "category": "host-pc-device",
    "title": "PCI device on her PC is supported by the new kernel: 00:08.0 System peripheral [0880]: Intel Corporation Xeon E3-1200 v5/v6 / E3-1500 v5 / 6th/7th/8th Gen Core Processor Gaussian Mixture Model [8086:1911]",
    "target": "host-pc",
-   "status": "SKIP-PENDING",
-   "reason": "runtime on her PC not yet confirmed",
-   "evidence": "device recorded in PC inventory (lspci/lsusb collected via visible terminal)"
+   "status": "PASS",
+   "reason": "present in live lspci at 00:08.0 with ID 8086:1911",
+   "evidence": "00:08.0 System peripheral [0880]: Intel Corporation Xeon E3-1200 v5/v6 / E3-1500 v5 / 6th/7th/8th Gen Core Processor Gaussian Mixture Model [8086:1911]"
   },
   {
    "id": "KHC-2598",
    "category": "host-pc-device",
    "title": "PCI device on her PC is supported by the new kernel: 00:12.0 Signal processing controller [1180]: Intel Corporation 400 Series Chipset Family On-Package Thermal Subsystem [8086:02f9]",
    "target": "host-pc",
-   "status": "SKIP-PENDING",
-   "reason": "runtime on her PC not yet confirmed",
-   "evidence": "device recorded in PC inventory (lspci/lsusb collected via visible terminal)"
+   "status": "PASS",
+   "reason": "present in live lspci at 00:12.0 with ID 8086:02f9",
+   "evidence": "00:12.0 Signal processing controller [1180]: Intel Corporation 400 Series Chipset Family On-Package Thermal Subsystem [8086:02f9]"
   },
   {
    "id": "KHC-2599",
    "category": "host-pc-device",
    "title": "PCI device on her PC is supported by the new kernel: 00:14.0 USB controller [0c03]: Intel Corporation 400 Series Chipset Family On-Package USB 3.2 Gen 2x1 (10 Gbs) xHCI Host Controller [8086:02ed]",
    "target": "host-pc",
-   "status": "SKIP-PENDING",
-   "reason": "runtime on her PC not yet confirmed",
-   "evidence": "device recorded in PC inventory (lspci/lsusb collected via visible terminal)"
+   "status": "PASS",
+   "reason": "present in live lspci at 00:14.0 with ID 8086:02ed",
+   "evidence": "00:14.0 USB controller [0c03]: Intel Corporation 400 Series Chipset Family On-Package USB 3.2 Gen 2x1 (10 Gbs) xHCI Host Controller [8086:02ed]"
   },
   {
    "id": "KHC-2600",
    "category": "host-pc-device",
    "title": "PCI device on her PC is supported by the new kernel: 00:14.2 RAM memory [0500]: Intel Corporation 400 Series Chipset Family On-Package Shared SRAM [8086:02ef]",
    "target": "host-pc",
-   "status": "SKIP-PENDING",
-   "reason": "runtime on her PC not yet confirmed",
-   "evidence": "device recorded in PC inventory (lspci/lsusb collected via visible terminal)"
+   "status": "PASS",
+   "reason": "present in live lspci at 00:14.2 with ID 8086:02ef",
+   "evidence": "00:14.2 RAM memory [0500]: Intel Corporation 400 Series Chipset Family On-Package Shared SRAM [8086:02ef]"
   },
   {
    "id": "KHC-2601",
    "category": "host-pc-device",
    "title": "PCI device on her PC is supported by the new kernel: 00:14.3 Network controller [0280]: Intel Corporation 400 Series Chipset Family On-Package CNVi WiFi [8086:02f0]",
    "target": "host-pc",
-   "status": "SKIP-PENDING",
-   "reason": "runtime on her PC not yet confirmed",
-   "evidence": "device recorded in PC inventory (lspci/lsusb collected via visible terminal)"
+   "status": "PASS",
+   "reason": "present in live lspci at 00:14.3 with ID 8086:02f0",
+   "evidence": "00:14.3 Network controller [0280]: Intel Corporation 400 Series Chipset Family On-Package CNVi WiFi [8086:02f0]"
   },
   {
    "id": "KHC-2602",
    "category": "host-pc-device",
    "title": "PCI device on her PC is supported by the new kernel: 00:16.0 Communication controller [0780]: Intel Corporation 400 Series Chipset Family On-Package MEI #1 [8086:02e0]",
    "target": "host-pc",
-   "status": "SKIP-PENDING",
-   "reason": "runtime on her PC not yet confirmed",
-   "evidence": "device recorded in PC inventory (lspci/lsusb collected via visible terminal)"
+   "status": "PASS",
+   "reason": "present in live lspci at 00:16.0 with ID 8086:02e0",
+   "evidence": "00:16.0 Communication controller [0780]: Intel Corporation 400 Series Chipset Family On-Package MEI #1 [8086:02e0]"
   },
   {
    "id": "KHC-2603",
    "category": "host-pc-device",
    "title": "PCI device on her PC is supported by the new kernel: 00:17.0 RAID bus controller [0104]: Intel Corporation SATA Controller (RAID 0/1/5/10) In-box Compatible ID (Mobile RST) [8086:282a]",
    "target": "host-pc",
-   "status": "SKIP-PENDING",
-   "reason": "runtime on her PC not yet confirmed",
-   "evidence": "device recorded in PC inventory (lspci/lsusb collected via visible terminal)"
+   "status": "PASS",
+   "reason": "present in live lspci at 00:17.0 with ID 8086:282a",
+   "evidence": "00:17.0 RAID bus controller [0104]: Intel Corporation SATA Controller (RAID 0/1/5/10) In-box Compatible ID (Mobile RST) [8086:282a]"
   },
   {
    "id": "KHC-2604",
    "category": "host-pc-device",
    "title": "PCI device on her PC is supported by the new kernel: 00:1d.0 PCI bridge [0604]: Intel Corporation 400 Series Chipset Family On-Package PCIe Root Port #9 [8086:02b0] (rev f0)",
    "target": "host-pc",
-   "status": "SKIP-PENDING",
-   "reason": "runtime on her PC not yet confirmed",
-   "evidence": "device recorded in PC inventory (lspci/lsusb collected via visible terminal)"
+   "status": "PASS",
+   "reason": "present in live lspci at 00:1d.0 with ID 8086:02b0",
+   "evidence": "00:1d.0 PCI bridge [0604]: Intel Corporation 400 Series Chipset Family On-Package PCIe Root Port #9 [8086:02b0] (rev f0)"
   },
   {
    "id": "KHC-2605",
    "category": "host-pc-device",
    "title": "PCI device on her PC is supported by the new kernel: 00:1f.0 ISA bridge [0601]: Intel Corporation 400 Series Chipset Family On-Package PCH-LP Prem-U LPC/eSPI Controller [8086:0284]",
    "target": "host-pc",
-   "status": "SKIP-PENDING",
-   "reason": "runtime on her PC not yet confirmed",
-   "evidence": "device recorded in PC inventory (lspci/lsusb collected via visible terminal)"
+   "status": "PASS",
+   "reason": "present in live lspci at 00:1f.0 with ID 8086:0284",
+   "evidence": "00:1f.0 ISA bridge [0601]: Intel Corporation 400 Series Chipset Family On-Package PCH-LP Prem-U LPC/eSPI Controller [8086:0284]"
   },
   {
    "id": "KHC-2606",
    "category": "host-pc-device",
    "title": "PCI device on her PC is supported by the new kernel: 00:1f.3 Audio device [0403]: Intel Corporation 400 Series Chipset Family On-Package HD Audio [8086:02c8]",
    "target": "host-pc",
-   "status": "SKIP-PENDING",
-   "reason": "runtime on her PC not yet confirmed",
-   "evidence": "device recorded in PC inventory (lspci/lsusb collected via visible terminal)"
+   "status": "PASS",
+   "reason": "present in live lspci at 00:1f.3 with ID 8086:02c8",
+   "evidence": "00:1f.3 Audio device [0403]: Intel Corporation 400 Series Chipset Family On-Package HD Audio [8086:02c8]"
   },
   {
    "id": "KHC-2607",
    "category": "host-pc-device",
    "title": "PCI device on her PC is supported by the new kernel: 00:1f.4 SMBus [0c05]: Intel Corporation 400 Series Chipset Family On-Package SMBus [8086:02a3]",
    "target": "host-pc",
-   "status": "SKIP-PENDING",
-   "reason": "runtime on her PC not yet confirmed",
-   "evidence": "device recorded in PC inventory (lspci/lsusb collected via visible terminal)"
+   "status": "PASS",
+   "reason": "present in live lspci at 00:1f.4 with ID 8086:02a3",
+   "evidence": "00:1f.4 SMBus [0c05]: Intel Corporation 400 Series Chipset Family On-Package SMBus [8086:02a3]"
   },
   {
    "id": "KHC-2608",
    "category": "host-pc-device",
    "title": "PCI device on her PC is supported by the new kernel: 00:1f.5 Serial bus controller [0c80]: Intel Corporation 400 Series Chipset Family On-Package SPI (flash) Controller [8086:02a4]",
    "target": "host-pc",
-   "status": "SKIP-PENDING",
-   "reason": "runtime on her PC not yet confirmed",
-   "evidence": "device recorded in PC inventory (lspci/lsusb collected via visible terminal)"
+   "status": "PASS",
+   "reason": "present in live lspci at 00:1f.5 with ID 8086:02a4",
+   "evidence": "00:1f.5 Serial bus controller [0c80]: Intel Corporation 400 Series Chipset Family On-Package SPI (flash) Controller [8086:02a4]"
   },
   {
    "id": "KHC-2609",
    "category": "host-pc-device",
    "title": "PCI device on her PC is supported by the new kernel: 01:00.0 Ethernet controller [0200]: Realtek Semiconductor Co., Ltd. RTL8111/8168/8211/8411 PCI Express Gigabit Ethernet Controller [10ec:8168] (rev 15)",
    "target": "host-pc",
-   "status": "SKIP-PENDING",
-   "reason": "runtime on her PC not yet confirmed",
-   "evidence": "device recorded in PC inventory (lspci/lsusb collected via visible terminal)"
+   "status": "PASS",
+   "reason": "present in live lspci at 01:00.0 with ID 10ec:8168",
+   "evidence": "01:00.0 Ethernet controller [0200]: Realtek Semiconductor Co., Ltd. RTL8111/8168/8211/8411 PCI Express Gigabit Ethernet Controller [10ec:8168] (rev 15)"
   },
   {
    "id": "KHC-2610",
    "category": "host-pc-device",
    "title": "USB device on her PC is supported by the new kernel: Bus 001 Device 001: ID 1d6b:0002 Linux Foundation 2.0 root hub",
    "target": "host-pc",
-   "status": "SKIP-PENDING",
-   "reason": "runtime on her PC not yet confirmed",
-   "evidence": "device recorded in PC inventory (lspci/lsusb collected via visible terminal)"
+   "status": "PASS",
+   "reason": "present in live lsusb with ID 1d6b:0002",
+   "evidence": "Bus 001 Device 001: ID 1d6b:0002 Linux Foundation 2.0 root hub"
   },
   {
    "id": "KHC-2611",
    "category": "host-pc-device",
    "title": "USB device on her PC is supported by the new kernel: Bus 001 Device 002: ID 1e7d:314c ROCCAT ROCCAT Pyro",
    "target": "host-pc",
-   "status": "SKIP-PENDING",
-   "reason": "runtime on her PC not yet confirmed",
-   "evidence": "device recorded in PC inventory (lspci/lsusb collected via visible terminal)"
+   "status": "PASS",
+   "reason": "present in live lsusb with ID 1e7d:314c",
+   "evidence": "Bus 001 Device 002: ID 1e7d:314c ROCCAT ROCCAT Pyro"
   },
   {
    "id": "KHC-2612",
    "category": "host-pc-device",
    "title": "USB device on her PC is supported by the new kernel: Bus 001 Device 003: ID 373b:1085 CX Wireless mouse -1k dongle",
    "target": "host-pc",
-   "status": "SKIP-PENDING",
-   "reason": "runtime on her PC not yet confirmed",
-   "evidence": "device recorded in PC inventory (lspci/lsusb collected via visible terminal)"
+   "status": "PASS",
+   "reason": "present in live lsusb with ID 373b:1085",
+   "evidence": "Bus 001 Device 003: ID 373b:1085 CX Wireless mouse -1k dongle"
   },
   {
    "id": "KHC-2613",
    "category": "host-pc-device",
    "title": "USB device on her PC is supported by the new kernel: Bus 001 Device 004: ID 0bda:5503 Realtek Semiconductor Corp. Integrated_Webcam_FHD",
    "target": "host-pc",
-   "status": "SKIP-PENDING",
-   "reason": "runtime on her PC not yet confirmed",
-   "evidence": "device recorded in PC inventory (lspci/lsusb collected via visible terminal)"
+   "status": "PASS",
+   "reason": "present in live lsusb with ID 0bda:5503",
+   "evidence": "Bus 001 Device 004: ID 0bda:5503 Realtek Semiconductor Corp. Integrated_Webcam_FHD"
   },
   {
    "id": "KHC-2614",
    "category": "host-pc-device",
    "title": "USB device on her PC is supported by the new kernel: Bus 001 Device 005: ID 1fd2:6103 Melfas LGD AIT Touch Controller",
    "target": "host-pc",
-   "status": "SKIP-PENDING",
-   "reason": "runtime on her PC not yet confirmed",
-   "evidence": "device recorded in PC inventory (lspci/lsusb collected via visible terminal)"
+   "status": "PASS",
+   "reason": "present in live lsusb with ID 1fd2:6103",
+   "evidence": "Bus 001 Device 005: ID 1fd2:6103 Melfas LGD AIT Touch Controller"
   },
   {
    "id": "KHC-2615",
    "category": "host-pc-device",
    "title": "USB device on her PC is supported by the new kernel: Bus 001 Device 006: ID 194f:0303 PreSonus Audio Electronics, Inc. AudioBox USB 96",
    "target": "host-pc",
-   "status": "SKIP-PENDING",
-   "reason": "runtime on her PC not yet confirmed",
-   "evidence": "device recorded in PC inventory (lspci/lsusb collected via visible terminal)"
+   "status": "PASS",
+   "reason": "present in live lsusb with ID 194f:0303",
+   "evidence": "Bus 001 Device 006: ID 194f:0303 PreSonus Audio Electronics, Inc. AudioBox USB 96"
   },
   {
    "id": "KHC-2616",
    "category": "host-pc-device",
    "title": "USB device on her PC is supported by the new kernel: Bus 001 Device 007: ID 8087:0aaa Intel Corp. Bluetooth 9460/9560 Jefferson Peak (JfP)",
    "target": "host-pc",
-   "status": "SKIP-PENDING",
-   "reason": "runtime on her PC not yet confirmed",
-   "evidence": "device recorded in PC inventory (lspci/lsusb collected via visible terminal)"
+   "status": "PASS",
+   "reason": "present in live lsusb with ID 8087:0aaa",
+   "evidence": "Bus 001 Device 007: ID 8087:0aaa Intel Corp. Bluetooth 9460/9560 Jefferson Peak (JfP)"
   },
   {
    "id": "KHC-2617",
    "category": "host-pc-device",
    "title": "USB device on her PC is supported by the new kernel: Bus 002 Device 001: ID 1d6b:0003 Linux Foundation 3.0 root hub",
    "target": "host-pc",
-   "status": "SKIP-PENDING",
-   "reason": "runtime on her PC not yet confirmed",
-   "evidence": "device recorded in PC inventory (lspci/lsusb collected via visible terminal)"
+   "status": "PASS",
+   "reason": "present in live lsusb with ID 1d6b:0003",
+   "evidence": "Bus 002 Device 001: ID 1d6b:0003 Linux Foundation 3.0 root hub"
   },
   {
    "id": "KHC-2618",
@@ -45007,5 +45007,15 @@
    "reason": "in System.map",
    "evidence": ""
   }
- ]
+ ],
+ "pc_runtime_run": {
+  "kernel": "7.3.7-natalie-pc",
+  "host": "natalie-inspiron5490aio",
+  "date": "2026-12-05",
+  "pc_counts": {
+   "PASS": 133,
+   "FAIL": 98,
+   "SKIP-PENDING": 0
+  }
+ }
 }
