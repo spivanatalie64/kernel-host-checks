@@ -9,6 +9,11 @@ Deterministic selection rule (also in README.md):
   1. Take each natural full set below, sorted by subject name.
   2. After all natural sets, take exported kernel symbols (__ksymtab_*
      in System.map) in alphabetical order until the total is exactly 5,000.
+
+v2 (2026-12-04): baseline regenerated from the build #3 (hardening-fix
+rebuild) final .config. Two hardening checks were redesigned because the
+v1 forms were unpassable -- see README.md "v2 baseline changes" for the
+Kconfig / runner evidence. No other expectation was weakened.
 """
 import argparse, json, re, sys
 from pathlib import Path
@@ -28,9 +33,11 @@ def main():
 
     # 1. kernel-config: every ENABLED symbol in the final .config (y or m)
     cfg = {}
+    cfg_entries = 0
     for line in cfg_text.splitlines():
         m = re.match(r"^(CONFIG_[A-Za-z0-9_]+)=(.*)$", line)
-        if m: cfg[m.group(1)] = m.group(2)
+        if m: cfg[m.group(1)] = m.group(2); cfg_entries += 1; continue
+        if re.match(r"^# (CONFIG_[A-Za-z0-9_]+) is not set", line): cfg_entries += 1
     for sym in sorted(s for s, v in cfg.items() if v in ("y", "m")):
         add("kernel-config",
             f"Config symbol {sym} is set to {cfg[sym]} in the final .config",
@@ -106,6 +113,32 @@ def main():
         seen.add(sym); hard_u.append((sym, state, desc))
     OFF_OK = {"BPF_SYSCALL", "USER_NS", "ZERO_CALL_USED_REGS"}
     for sym, state, desc in hard_u:
+        # v2 redesign (a): IO_STRICT_DEVMEM is unpassable as a plain =y
+        # expectation alongside DEVMEM=n -- lib/Kconfig.debug: STRICT_DEVMEM
+        # depends on DEVMEM, and IO_STRICT_DEVMEM depends on STRICT_DEVMEM.
+        # Compound check preserving the security property (no unfiltered
+        # /dev/mem access). See README "v2 baseline changes".
+        if sym == "IO_STRICT_DEVMEM":
+            add("hardening",
+                f"Hardening/mitigation posture: CONFIG_{sym} ({desc}) -- v2 compound check: no unfiltered /dev/mem access (CONFIG_DEVMEM not set OR CONFIG_IO_STRICT_DEVMEM=y)",
+                "hardening",
+                "hardening-compound: PASS iff CONFIG_DEVMEM is not set in the final .config (no /dev/mem device at all, strictly stronger than filtering it) OR CONFIG_IO_STRICT_DEVMEM=y; FAIL otherwise (e.g. the pre-fix config with CONFIG_DEVMEM=y and IO_STRICT_DEVMEM not set)",
+                "no unfiltered /dev/mem access: CONFIG_DEVMEM not set OR CONFIG_IO_STRICT_DEVMEM=y",
+                f"CONFIG_{sym}")
+            continue
+        # v2 redesign (b): MODULE_SIG_FORCE -- v1 expected the symbol to be
+        # ABSENT and the runner counted mere presence of its config line as
+        # FAIL; once CONFIG_MODULE_SIG=y the line necessarily appears, so
+        # the v1 check was unpassable. v2 checks the symbol's actual value:
+        # an explicit not-set line must be recorded (absence also fails).
+        if sym == "MODULE_SIG_FORCE":
+            add("hardening",
+                f"Hardening/mitigation posture: CONFIG_{sym} ({desc}) -- v2 value check: the symbol's actual recorded value in the final .config (explicit not-set line required; mere absence fails)",
+                "hardening",
+                "hardening-state-explicit: read CONFIG_MODULE_SIG_FORCE in the final .config and require an explicit '# CONFIG_MODULE_SIG_FORCE is not set' line; a set value or the total absence of any line both fail",
+                "not set (explicitly recorded in .config)",
+                f"CONFIG_{sym}")
+            continue
         if state == "ABSENT-IN-CONFIG":
             exp, want = "absent from this kernel's config namespace", "absent"
         elif "(off expected)" in desc:
@@ -145,7 +178,7 @@ def main():
         ("bzImage is a Linux kernel x86 boot executable for 7.3.7-natalie-pc", "file-type: `file` output on the bzImage"),
         ("bzImage version string reports clang version 23.1.5 and LLD 23.1.5", "version-string: scripts/extract-vmlinux on the bzImage, then strings (the compressed bzImage does not expose the string directly)"),
         ("System.map contains more than 100000 symbol lines", "count lines in dist/System.map"),
-        ("final .config contains exactly 4936 symbol entries (set plus not-set)", "count CONFIG_ entries (set and '# CONFIG_ ... is not set') in the final .config"),
+        (f"final .config contains exactly {cfg_entries} symbol entries (set plus not-set)", "count CONFIG_ entries (set and '# CONFIG_ ... is not set') in the final .config"),
         ("kernel tarball lists the bzImage among its members", "tar -tzf member listing"),
         ("kernel tarball contains the same number of .ko modules as the staging tree", "tar -tzf .ko count vs staging .ko count"),
         ("vmlinux was linked by LLD 23.1.5 from clang 23.1.5 objects", "readelf -p .comment on linux-7.3.7/vmlinux"),

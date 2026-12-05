@@ -7,6 +7,12 @@ is recorded for them. CVE checks fetch CISA KEV / kernel.org CNA / NVD /
 Arch tracker LIVE at run time.
 Usage: run_checks.py [--base ~/builds/kernel-pc] [--checks checks.json]
                      [--out results.json]
+
+v2 (2026-12-04): evaluates the two redesigned hardening checks
+(hardening-compound for IO_STRICT_DEVMEM, hardening-state-explicit for
+MODULE_SIG_FORCE) and reads the config-entry-count expectation from the
+check title instead of a hard-coded number. See README "v2 baseline
+changes".
 """
 import argparse, json, re, subprocess, sys, urllib.request
 from pathlib import Path
@@ -116,7 +122,22 @@ def main():
                 verdict(c, "PASS" if ok else "FAIL", f"size={p.stat().st_size if p.exists() else 0}")
             elif cat == "hardening":
                 sym = subj
-                if exp.startswith("=y"):
+                if "hardening-compound" in c["method"]:
+                    # v2: IO_STRICT_DEVMEM compound property -- no unfiltered
+                    # /dev/mem access: DEVMEM off (stronger) OR strict on.
+                    devmem_off = "CONFIG_DEVMEM" in notset or "CONFIG_DEVMEM" not in cfg
+                    strict_on = cfg.get(sym) == "y"
+                    ok = devmem_off or strict_on
+                    verdict(c, "PASS" if ok else "FAIL",
+                            f"CONFIG_DEVMEM={cfg.get('CONFIG_DEVMEM', 'not set')} {sym}={cfg.get(sym, 'absent')} "
+                            f"({'DEVMEM off' if devmem_off else 'IO_STRICT on' if strict_on else 'unfiltered /dev/mem possible'})")
+                elif "hardening-state-explicit" in c["method"]:
+                    # v2: MODULE_SIG_FORCE value check -- PASS only on an
+                    # explicit not-set line; a set value OR total absence fail.
+                    ok = sym in notset
+                    verdict(c, "PASS" if ok else "FAIL",
+                            f"{sym}={'explicit not-set line' if ok else ('set to ' + cfg[sym] if sym in cfg else 'absent (no line in config)')}")
+                elif exp.startswith("=y"):
                     ok = cfg.get(sym) == "y"; verdict(c, "PASS" if ok else "FAIL", f"{sym}={cfg.get(sym, 'not set')}")
                 elif exp.startswith("not set"):
                     ok = sym in notset or sym not in cfg; verdict(c, "PASS" if ok else "FAIL", f"{sym}={'set to ' + cfg[sym] if sym in cfg else 'not set'}")
@@ -143,8 +164,9 @@ def main():
                     verdict(c, "PASS" if ok else "FAIL", out.strip())
                 elif "System.map contains" in t:
                     n = sysmap.count("\n"); verdict(c, "PASS" if n > 100000 else "FAIL", f"lines={n}")
-                elif "exactly 4936" in t:
-                    n = len(cfg) + len(notset); verdict(c, "PASS" if n == 4936 else "FAIL", f"entries={n}")
+                elif "symbol entries" in t:
+                    mnum = re.search(r"exactly (\d+)", t); want_n = int(mnum.group(1)) if mnum else -1
+                    n = len(cfg) + len(notset); verdict(c, "PASS" if n == want_n else "FAIL", f"entries={n} expected={want_n}")
                 elif "tarball lists the bzImage" in t:
                     rc, out = sh(f"tar -tzf {base}/dist/kernel-7.3.7-natalie-pc.tar.gz | grep -c bzImage")
                     verdict(c, "PASS" if out.strip().isdigit() and int(out.strip()) >= 1 else "FAIL", f"matches={out.strip()}")
@@ -159,7 +181,7 @@ def main():
                 elif "embeds its config" in t:
                     rc, out = sh(f"{base}/linux-7.3.7/scripts/extract-ikconfig {base}/dist/bzImage-7.3.7-natalie-pc 2>/dev/null | wc -c")
                     n = int(out.strip()) if out.strip().isdigit() else 0
-                    verdict(c, "PASS" if n > 0 else "FAIL", f"extracted bytes={n} (CONFIG_IKCONFIG not enabled)")
+                    verdict(c, "PASS" if n > 0 else "FAIL", f"extracted bytes={n}" if n > 0 else f"extracted bytes={n} (CONFIG_IKCONFIG not enabled)")
                 else:
                     verdict(c, "FAIL", "no runner branch")
             elif cat == "boot-filesystem":
