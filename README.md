@@ -18,7 +18,9 @@ make. Tests.. Scripts..."). Apache-2.0.
   No check is invented filler: every check names a distinct config
   symbol, module file, syscall, exported symbol, PC hardware item,
   inventory file, hardening symbol, live-CVE item, artifact, or
-  boot/filesystem requirement found in that source data.
+  boot/filesystem requirement found in that source data — plus, in the
+  `requirement` set, a config symbol a *named external consumer* needs
+  even when that source data does not have it enabled.
 - `run_checks.py` / `run_checks.sh` — the runner. Executes the runnable
   subset against the kernel artifacts/config/source and the build host,
   fetches the CVE sources **live** at run time (CISA KEV, kernel.org CNA,
@@ -39,7 +41,8 @@ the generator on the same build tree produces the identical file.
 | Category | Count | Source data |
 |---|---|---|
 | kernel-config | 1,870 | every enabled (`=y`/`=m`) symbol in the final .config (v2 baseline, build #3) |
-| exported-symbol | 2,258 | `__ksymtab_*` entries in System.map, alphabetical fill to 5,000 |
+| requirement | 3 | config symbols a named runtime consumer needs even when the build did not enable them (v3, issue #1) |
+| exported-symbol | 2,255 | `__ksymtab_*` entries in System.map, alphabetical fill to 5,000 |
 | syscall | 422 | every row of `arch/x86/entry/syscalls/syscall_64.tbl` |
 | host-pc-module | 208 | every module in the PC's `lsmod` inventory |
 | module | 94 | every `.ko` in the staging tree |
@@ -103,6 +106,75 @@ No other hardening expectation was changed, and no expectation was
 changed to a value the build #3 kernel does not have. The runner
 changes (`hardening-compound`, `hardening-state-explicit`, and the
 title-parsed entry count) are documented in `run_checks.py`.
+
+## v3 — the `requirement` category (2026-12-11, issue #1)
+
+**The blind spot.** The `kernel-config` set is generated as *every symbol
+the build enabled*. A symbol that gets dropped from `.config` therefore
+drops out of the suite too — it stops existing instead of failing. Build #6
+of `7.3.7-natalie-pc` shipped with `# CONFIG_NFT_CT is not set`, and Mullvad
+VPN could not connect at all (its firewall ruleset emits `ct state` on every
+policy, including `Blocked`; the kernel answered the netlink batch with
+`ENOENT`). The suite reported ~4,900 PASS against a kernel that could not
+run the VPN it was built for. The suite can only ever confirm what the build
+already decided.
+
+**The change.** A `requirement` natural set: config symbols a *named*
+runtime consumer needs regardless of what this build enabled, each entry
+carrying the consumer in its title so the list stays auditable:
+
+| Symbol | Required by |
+|---|---|
+| `CONFIG_NFT_CT` | Mullvad 2026.5 firewall — `check_ct_established()` emits `nft_expr!(ct state)` on every policy |
+| `CONFIG_NFT_SOCKET` | Mullvad 2026.5 firewall — split tunnelling emits `socket cgroupv2 level 1` |
+| `CONFIG_NFT_MASQ` | Mullvad 2026.5 firewall — split tunnelling emits `masquerade` |
+
+The runner passes only on `=y`/`=m` and reports the config line as evidence.
+Because the set is emitted alongside the other natural sets and the fill is
+computed as `5000 - natural`, the exported-symbol fill drops 2,258 →
+**2,255** and the total stays exactly 5,000. `KHC-0001` … `KHC-2742` are
+unchanged; `KHC-2743` … `KHC-2745` are the new checks; the three
+alphabetically-last fillers (`blk_mq_free_request`, `blk_mq_free_tag_set`,
+`blk_mq_freeze_queue_nomemsave`) are the ones given up.
+
+**v3 regeneration inputs (and what is no longer on disk).** The original
+build tree is gone: `~/builds/kernel-pc` does not exist on usiso (checked
+2026-12-11) and the local build server was offline, so v3 was regenerated
+from the build #3 artifacts kept on the PC —
+`~/kernel-dist/extract/` (config, `System.map`, staging: 1,870 enabled
+symbols / 94 modules / 4,966 entries, matching the committed baseline
+exactly) plus `~/PC-INVENTORY/`. Two generator inputs no longer exist
+anywhere on disk and were reconstructed:
+
+- `arch/x86/entry/syscalls/syscall_64.tbl` — upstream `v7.3`, 422 rows,
+  matching the 422 committed syscall checks.
+- `~/kernel-checks.log` Section C (the 58-symbol hardening audit) — rebuilt
+  from the committed `hardening` checks, inverting title/expected back to
+  `HARDENING <state> <symbol> (<desc>)`.
+
+The reconstruction is not taken on trust: running the **pristine** v2
+generator against those inputs reproduced the committed `checks.json` byte
+for byte (`sha256 65de448febd2e8f2d2375bef410d00192dc589bc770e558f7b97a5d01aada90f`).
+That is the evidence the inputs are faithful.
+
+**Verification of the change itself** (three runs against the same tree):
+
+| Run | Suite | Config | PASS / SKIP / FAIL |
+|---|---|---|---|
+| A | v2 (committed) | build #3 | 4,761 / 231 / 8 |
+| B | v3 | build #3 (`NFT_*` not set) | 4,758 / 231 / **11** |
+| C | v3 | build #3 with the 3 symbols set to `=m` | 4,761 / 231 / 8 |
+
+A→B: exactly 3 checks added (the `requirement` set, all FAIL) and 3 fill
+symbols removed; **zero** verdict changes among the 4,997 shared checks.
+B→C: **exactly 3** status changes, all `FAIL → PASS`; every other verdict
+identical. The 8 FAILs common to A and C are environmental — the
+reconstructed tree has no `SHA256SUMS`, no `vmlinux`, no `checks/vulns`
+checkout — and are unchanged by this work.
+
+`results.json` was deliberately **not** regenerated: the committed copy
+holds her PC's runtime-confirmed verdicts, and overwriting it from this
+machine would destroy them.
 
 ## How to run
 

@@ -14,6 +14,12 @@ v2 (2026-12-04): baseline regenerated from the build #3 (hardening-fix
 rebuild) final .config. Two hardening checks were redesigned because the
 v1 forms were unpassable -- see README.md "v2 baseline changes" for the
 Kconfig / runner evidence. No other expectation was weakened.
+
+v3 (2026-12-11): new `requirement` natural set, see section 11 below --
+symbols a known runtime consumer needs regardless of what this build
+enabled. The kernel-config set can only ever list symbols the build DID
+enable, so a symbol dropped from .config vanished from the suite instead
+of failing it (issue #1).
 """
 import argparse, json, re, sys
 from pathlib import Path
@@ -205,8 +211,32 @@ def main():
             "boot", f"config-state: read {sym} in the final .config; requirement source: {why}",
             f"{sym} enabled", sym)
 
+    # 11. requirement: symbols a known runtime consumer needs regardless of
+    # what this build decided. Section 1 only ever lists symbols the build
+    # ENABLED, so a symbol dropped from .config disappears from the suite
+    # rather than failing it -- build #6 shipped without CONFIG_NFT_CT and
+    # Mullvad VPN could not connect, while the suite reported ~4,900 PASS
+    # (issue #1). Each entry names the consumer that needs it so the list
+    # stays auditable instead of drifting into "probably needed". Emitted as
+    # a natural set, so the exported-symbol fill below absorbs it and the
+    # total stays exactly 5,000.
+    requirement_items = [
+        ("CONFIG_NFT_CT",
+         "Mullvad VPN 2026.5 firewall: talpid check_ct_established() emits nft_expr!(ct state) on every policy, including Blocked"),
+        ("CONFIG_NFT_SOCKET",
+         "Mullvad VPN 2026.5 firewall: split tunnelling emits socket cgroupv2 level 1"),
+        ("CONFIG_NFT_MASQ",
+         "Mullvad VPN 2026.5 firewall: split tunnelling emits masquerade to fix the source IP of rerouted packets"),
+    ]
+    for sym, why in requirement_items:
+        add("requirement",
+            f"Required config symbol {sym} is enabled (=y or =m): {why}",
+            "requirement",
+            f"config-state: read {sym} in the final .config and require =y or =m; requirement source: {why}",
+            f"{sym} enabled", sym)
+
     natural = len(checks)
-    # 11. exported-symbol fill: alphabetical __ksymtab_ symbols until exactly 5000
+    # 12. exported-symbol fill: alphabetical __ksymtab_ symbols until exactly 5000
     exported = sorted(set(re.findall(r"__ksymtab_([A-Za-z0-9_]+)",
                       (base / "dist/System.map").read_text())))
     need = 5000 - natural
@@ -223,7 +253,7 @@ def main():
     for c in checks: counts[c["category"]] = counts.get(c["category"], 0) + 1
     doc = {"suite": "kernel-host-checks", "kernel": "7.3.7-natalie-pc",
            "total": len(checks), "category_counts": counts,
-           "selection_rule": "Natural full sets (config, modules, syscalls, PC lsmod, PCI/USB devices, inventory files, hardening audit, live-CVE items, artifact items, boot/filesystem requirements), each sorted by subject; then exported __ksymtab symbols in alphabetical order until the total is exactly 5000.",
+           "selection_rule": "Natural full sets (config, modules, syscalls, PC lsmod, PCI/USB devices, inventory files, hardening audit, live-CVE items, artifact items, boot/filesystem requirements, required config symbols), each sorted by subject; then exported __ksymtab symbols in alphabetical order until the total is exactly 5000.",
            "checks": checks}
     Path(args.out).write_text(json.dumps(doc, indent=1) + "\n")
     print(f"total={len(checks)} counts={counts} natural={natural} exported_fill={need}")
