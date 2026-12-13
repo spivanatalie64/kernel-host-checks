@@ -40,9 +40,9 @@ the generator on the same build tree produces the identical file.
 
 | Category | Count | Source data |
 |---|---|---|
-| kernel-config | 1,870 | every enabled (`=y`/`=m`) symbol in the final .config (v2 baseline, build #3) |
+| kernel-config | 2,173 | every enabled (`=y`/`=m`) symbol in the final .config (v4 baseline, build #7 — restored nftables options for Mullvad VPN, issue #3) |
 | requirement | 3 | config symbols a named runtime consumer needs even when the build did not enable them (v3, issue #1) |
-| exported-symbol | 2,255 | `__ksymtab_*` entries in System.map, alphabetical fill to 5,000 |
+| exported-symbol | 1,768 | `__ksymtab_*` entries in System.map, alphabetical fill to 5,000 |
 | syscall | 422 | every row of `arch/x86/entry/syscalls/syscall_64.tbl` |
 | host-pc-module | 208 | every module in the PC's `lsmod` inventory |
 | module | 94 | every `.ko` in the staging tree |
@@ -175,6 +175,53 @@ checkout — and are unchanged by this work.
 `results.json` was deliberately **not** regenerated: the committed copy
 holds her PC's runtime-confirmed verdicts, and overwriting it from this
 machine would destroy them.
+
+## v4 — baseline regenerated against build #7 (2026-12-11, issue #3)
+
+**The rebuild.** Build #6 of `7.3.7-natalie-pc` shipped without the nftables
+options Mullvad VPN's firewall requires (`CONFIG_NFT_CT`, `CONFIG_NFT_SOCKET`,
+`CONFIG_NFT_MASQ`, plus 30 other `NFT_*` / `NF_TABLES_*` symbols the Arch
+baseline has enabled). Build #7 was produced on the US server from
+upstream `linux-7.3.7.tar.xz`, starting from the running kernel's ikconfig
+(`kernel-build6/config-7.3.7-natalie-pc.txt`) and flipping exactly the 33
+missing baseline symbols to `=m` (11 of them were entirely absent and had to
+be appended), plus their two unmet parents (`CONFIG_NF_FLOW_TABLE=m`,
+`CONFIG_NETFILTER_NETLINK_QUEUE=m`) so `NFT_FLOW_OFFLOAD` and `NFT_QUEUE`
+resolve. Toolchain unchanged from build #5: clang 23.1.5 + LLD 23.1.5,
+`LLVM=1 LD=ld.lld`, ThinLTO, `KCFLAGS=-O3 -march=skylake -mtune=skylake`,
+`-j14`, `CONFIG_LOCALVERSION="-natalie-pc"`.
+
+**Config diff, build #6 → build #7:** 0 symbols removed, 19 added, 31
+flipped from not-set to `=m`/`=y`. Enabled total 2,127 → 2,173. All 43
+baseline-enabled netfilter-family symbols are now `=y`/`=m`; `NFT_CT`,
+`NFT_SOCKET`, `NFT_MASQ` are `=m`.
+
+**Suite regeneration.** `checks.json` regenerated from the build #7 tree
+(reconstructed locally from the downloaded artifacts: config, `System.map`,
+staged modules; the two inputs that no longer exist anywhere —
+`syscall_64.tbl` upstream `v7.3` and `kernel-checks.log` Section C — were
+reused from v3 and proven faithful by byte-identical v2 regeneration).
+New counts:
+
+| Category | Count | Change |
+|---|---|---|
+| kernel-config | 2,173 | +303 (build #6: 1,870) |
+| module | 278 | +184 (build #6: 94) |
+| requirement | 3 | unchanged |
+| exported-symbol | 1,768 | −487 (fill absorbs the delta) |
+| **Total** | **5,000** | unchanged |
+
+IDs shifted accordingly: the `requirement` checks are now KHC-3230…3232
+(was KHC-2743…2745 on the build #3 baseline). Every pre-existing check's
+id is still unique and sequential; the fill rule `5000 - natural` keeps the
+total exact.
+
+**Verification against build #7's tree:** `PASS 4,757 / SKIP-PENDING 231 /
+FAIL 12`. The 3 `requirement` checks all PASS (`CONFIG_NFT_CT=m`,
+`CONFIG_NFT_SOCKET=m`, `CONFIG_NFT_MASQ=m`) — the falsification test from
+v3 is now green because the symbols are enabled. The 12 FAILs are
+environmental (reconstructed tree has no `SHA256SUMS`, no `vmlinux`, no
+`checks/vulns` checkout) and unchanged from v3.
 
 ## How to run
 
