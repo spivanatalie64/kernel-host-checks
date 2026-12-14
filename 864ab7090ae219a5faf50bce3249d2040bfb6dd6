@@ -1,0 +1,24 @@
+Why this change: PR #2's CodeRabbit review flagged that the new
+requirement set was emitted in hand-written order (CT, SOCKET, MASQ)
+while the generator's documented selection rule -- and every other
+natural set -- is subject-sorted. Leaving it would keep generator and
+documentation contradicting each other, and KHC IDs not in subject
+order for this category.
+
+The fix is safe to make now because faithfulness was proven before
+editing: the pristine generator, run against inputs reconstructed on
+the PC from the hash-verified build #7 artifacts (plus a Section C
+hardening log rebuilt inversely from the committed hardening checks),
+reproduces the previously committed checks.json semantically
+entry-for-entry (sha256 7059274f6958db49cdae0a9675c6ffd232b30afb4353ebb39621c99613e52e6c,
+the same sha quoted by the build #7 regeneration commit). After the
+one-line sort, the diff is exactly the KHC-3231/KHC-3232 subject swap;
+counts and total (5,000) are unchanged.
+
+Context (issue #3 step 3): the PC was rebooted onto build #8 on
+2026-12-11 and build #9 on 2026-12-13; the requirement symbols are =m
+in all three configs, Mullvad's ct/socket/masquerade expressions are
+verified working in an unprivileged netns on the running kernel, and
+the full suite re-run against build #7 (PASS 4764 / SKIP 231 / FAIL 5,
+requirement checks 3/3 PASS) is recorded on issue #3. results.json is
+untouched because it holds the PC's runtime-confirmed verdicts.
