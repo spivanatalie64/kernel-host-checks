@@ -29091,20 +29091,20 @@
   {
    "id": "KHC-3231",
    "category": "requirement",
-   "title": "Required config symbol CONFIG_NFT_SOCKET is enabled (=y or =m): Mullvad VPN 2026.5 firewall: split tunnelling emits socket cgroupv2 level 1",
-   "target": "requirement",
-   "method": "config-state: read CONFIG_NFT_SOCKET in the final .config and require =y or =m; requirement source: Mullvad VPN 2026.5 firewall: split tunnelling emits socket cgroupv2 level 1",
-   "expected": "CONFIG_NFT_SOCKET enabled",
-   "subject": "CONFIG_NFT_SOCKET"
-  },
-  {
-   "id": "KHC-3232",
-   "category": "requirement",
    "title": "Required config symbol CONFIG_NFT_MASQ is enabled (=y or =m): Mullvad VPN 2026.5 firewall: split tunnelling emits masquerade to fix the source IP of rerouted packets",
    "target": "requirement",
    "method": "config-state: read CONFIG_NFT_MASQ in the final .config and require =y or =m; requirement source: Mullvad VPN 2026.5 firewall: split tunnelling emits masquerade to fix the source IP of rerouted packets",
    "expected": "CONFIG_NFT_MASQ enabled",
    "subject": "CONFIG_NFT_MASQ"
+  },
+  {
+   "id": "KHC-3232",
+   "category": "requirement",
+   "title": "Required config symbol CONFIG_NFT_SOCKET is enabled (=y or =m): Mullvad VPN 2026.5 firewall: split tunnelling emits socket cgroupv2 level 1",
+   "target": "requirement",
+   "method": "config-state: read CONFIG_NFT_SOCKET in the final .config and require =y or =m; requirement source: Mullvad VPN 2026.5 firewall: split tunnelling emits socket cgroupv2 level 1",
+   "expected": "CONFIG_NFT_SOCKET enabled",
+   "subject": "CONFIG_NFT_SOCKET"
   },
   {
    "id": "KHC-3233",

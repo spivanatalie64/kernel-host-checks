@@ -228,7 +228,10 @@ def main():
         ("CONFIG_NFT_MASQ",
          "Mullvad VPN 2026.5 firewall: split tunnelling emits masquerade to fix the source IP of rerouted packets"),
     ]
-    for sym, why in requirement_items:
+    # Sorted by subject like every other natural set above -- the selection
+    # rule in this file's docstring states each set is subject-sorted, and
+    # the hand-written CT/SOCKET/MASQ order contradicted that for this set.
+    for sym, why in sorted(requirement_items):
         add("requirement",
             f"Required config symbol {sym} is enabled (=y or =m): {why}",
             "requirement",
