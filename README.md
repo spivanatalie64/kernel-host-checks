@@ -18,7 +18,9 @@ make. Tests.. Scripts..."). Apache-2.0.
   No check is invented filler: every check names a distinct config
   symbol, module file, syscall, exported symbol, PC hardware item,
   inventory file, hardening symbol, live-CVE item, artifact, or
-  boot/filesystem requirement found in that source data.
+  boot/filesystem requirement found in that source data — plus, in the
+  `requirement` set, a config symbol a *named external consumer* needs
+  even when that source data does not have it enabled.
 - `run_checks.py` / `run_checks.sh` — the runner. Executes the runnable
   subset against the kernel artifacts/config/source and the build host,
   fetches the CVE sources **live** at run time (CISA KEV, kernel.org CNA,
@@ -38,8 +40,9 @@ the generator on the same build tree produces the identical file.
 
 | Category | Count | Source data |
 |---|---|---|
-| kernel-config | 1,870 | every enabled (`=y`/`=m`) symbol in the final .config (v2 baseline, build #3) |
-| exported-symbol | 2,258 | `__ksymtab_*` entries in System.map, alphabetical fill to 5,000 |
+| kernel-config | 2,173 | every enabled (`=y`/`=m`) symbol in the final .config (v4 baseline, build #7 — restored nftables options for Mullvad VPN, issue #3) |
+| requirement | 3 | config symbols a named runtime consumer needs even when the build did not enable them (v3, issue #1) |
+| exported-symbol | 1,768 | `__ksymtab_*` entries in System.map, alphabetical fill to 5,000 |
 | syscall | 422 | every row of `arch/x86/entry/syscalls/syscall_64.tbl` |
 | host-pc-module | 208 | every module in the PC's `lsmod` inventory |
 | module | 94 | every `.ko` in the staging tree |
@@ -103,6 +106,122 @@ No other hardening expectation was changed, and no expectation was
 changed to a value the build #3 kernel does not have. The runner
 changes (`hardening-compound`, `hardening-state-explicit`, and the
 title-parsed entry count) are documented in `run_checks.py`.
+
+## v3 — the `requirement` category (2026-12-11, issue #1)
+
+**The blind spot.** The `kernel-config` set is generated as *every symbol
+the build enabled*. A symbol that gets dropped from `.config` therefore
+drops out of the suite too — it stops existing instead of failing. Build #6
+of `7.3.7-natalie-pc` shipped with `# CONFIG_NFT_CT is not set`, and Mullvad
+VPN could not connect at all (its firewall ruleset emits `ct state` on every
+policy, including `Blocked`; the kernel answered the netlink batch with
+`ENOENT`). The suite reported ~4,900 PASS against a kernel that could not
+run the VPN it was built for. The suite can only ever confirm what the build
+already decided.
+
+**The change.** A `requirement` natural set: config symbols a *named*
+runtime consumer needs regardless of what this build enabled, each entry
+carrying the consumer in its title so the list stays auditable:
+
+| Symbol | Required by |
+|---|---|
+| `CONFIG_NFT_CT` | Mullvad 2026.5 firewall — `check_ct_established()` emits `nft_expr!(ct state)` on every policy |
+| `CONFIG_NFT_SOCKET` | Mullvad 2026.5 firewall — split tunnelling emits `socket cgroupv2 level 1` |
+| `CONFIG_NFT_MASQ` | Mullvad 2026.5 firewall — split tunnelling emits `masquerade` |
+
+The runner passes only on `=y`/`=m` and reports the config line as evidence.
+Because the set is emitted alongside the other natural sets and the fill is
+computed as `5000 - natural`, the exported-symbol fill drops 2,258 →
+**2,255** and the total stays exactly 5,000. `KHC-0001` … `KHC-2742` are
+unchanged; `KHC-2743` … `KHC-2745` are the new checks; the three
+alphabetically-last fillers (`blk_mq_free_request`, `blk_mq_free_tag_set`,
+`blk_mq_freeze_queue_nomemsave`) are the ones given up.
+
+**v3 regeneration inputs (and what is no longer on disk).** The original
+build tree is gone: `~/builds/kernel-pc` does not exist on usiso (checked
+2026-12-11) and the local build server was offline, so v3 was regenerated
+from the build #3 artifacts kept on the PC —
+`~/kernel-dist/extract/` (config, `System.map`, staging: 1,870 enabled
+symbols / 94 modules / 4,966 entries, matching the committed baseline
+exactly) plus `~/PC-INVENTORY/`. Two generator inputs no longer exist
+anywhere on disk and were reconstructed:
+
+- `arch/x86/entry/syscalls/syscall_64.tbl` — upstream `v7.3`, 422 rows,
+  matching the 422 committed syscall checks.
+- `~/kernel-checks.log` Section C (the 58-symbol hardening audit) — rebuilt
+  from the committed `hardening` checks, inverting title/expected back to
+  `HARDENING <state> <symbol> (<desc>)`.
+
+The reconstruction is not taken on trust: running the **pristine** v2
+generator against those inputs reproduced the committed `checks.json` byte
+for byte (`sha256 65de448febd2e8f2d2375bef410d00192dc589bc770e558f7b97a5d01aada90f`).
+That is the evidence the inputs are faithful.
+
+**Verification of the change itself** (three runs against the same tree):
+
+| Run | Suite | Config | PASS / SKIP / FAIL |
+|---|---|---|---|
+| A | v2 (committed) | build #3 | 4,761 / 231 / 8 |
+| B | v3 | build #3 (`NFT_*` not set) | 4,758 / 231 / **11** |
+| C | v3 | build #3 with the 3 symbols set to `=m` | 4,761 / 231 / 8 |
+
+A→B: exactly 3 checks added (the `requirement` set, all FAIL) and 3 fill
+symbols removed; **zero** verdict changes among the 4,997 shared checks.
+B→C: **exactly 3** status changes, all `FAIL → PASS`; every other verdict
+identical. The 8 FAILs common to A and C are environmental — the
+reconstructed tree has no `SHA256SUMS`, no `vmlinux`, no `checks/vulns`
+checkout — and are unchanged by this work.
+
+`results.json` was deliberately **not** regenerated: the committed copy
+holds her PC's runtime-confirmed verdicts, and overwriting it from this
+machine would destroy them.
+
+## v4 — baseline regenerated against build #7 (2026-12-11, issue #3)
+
+**The rebuild.** Build #6 of `7.3.7-natalie-pc` shipped without the nftables
+options Mullvad VPN's firewall requires (`CONFIG_NFT_CT`, `CONFIG_NFT_SOCKET`,
+`CONFIG_NFT_MASQ`, plus 30 other `NFT_*` / `NF_TABLES_*` symbols the Arch
+baseline has enabled). Build #7 was produced on the US server from
+upstream `linux-7.3.7.tar.xz`, starting from the running kernel's ikconfig
+(`kernel-build6/config-7.3.7-natalie-pc.txt`) and flipping exactly the 33
+missing baseline symbols to `=m` (11 of them were entirely absent and had to
+be appended), plus their two unmet parents (`CONFIG_NF_FLOW_TABLE=m`,
+`CONFIG_NETFILTER_NETLINK_QUEUE=m`) so `NFT_FLOW_OFFLOAD` and `NFT_QUEUE`
+resolve. Toolchain unchanged from build #5: clang 23.1.5 + LLD 23.1.5,
+`LLVM=1 LD=ld.lld`, ThinLTO, `KCFLAGS=-O3 -march=skylake -mtune=skylake`,
+`-j14`, `CONFIG_LOCALVERSION="-natalie-pc"`.
+
+**Config diff, build #6 → build #7:** 0 symbols removed, 19 added, 31
+flipped from not-set to `=m`/`=y`. Enabled total 2,127 → 2,173. All 43
+baseline-enabled netfilter-family symbols are now `=y`/`=m`; `NFT_CT`,
+`NFT_SOCKET`, `NFT_MASQ` are `=m`.
+
+**Suite regeneration.** `checks.json` regenerated from the build #7 tree
+(reconstructed locally from the downloaded artifacts: config, `System.map`,
+staged modules; the two inputs that no longer exist anywhere —
+`syscall_64.tbl` upstream `v7.3` and `kernel-checks.log` Section C — were
+reused from v3 and proven faithful by byte-identical v2 regeneration).
+New counts:
+
+| Category | Count | Change |
+|---|---|---|
+| kernel-config | 2,173 | +303 (build #6: 1,870) |
+| module | 278 | +184 (build #6: 94) |
+| requirement | 3 | unchanged |
+| exported-symbol | 1,768 | −487 (fill absorbs the delta) |
+| **Total** | **5,000** | unchanged |
+
+IDs shifted accordingly: the `requirement` checks are now KHC-3230…3232
+(was KHC-2743…2745 on the build #3 baseline). Every pre-existing check's
+id is still unique and sequential; the fill rule `5000 - natural` keeps the
+total exact.
+
+**Verification against build #7's tree:** `PASS 4,757 / SKIP-PENDING 231 /
+FAIL 12`. The 3 `requirement` checks all PASS (`CONFIG_NFT_CT=m`,
+`CONFIG_NFT_SOCKET=m`, `CONFIG_NFT_MASQ=m`) — the falsification test from
+v3 is now green because the symbols are enabled. The 12 FAILs are
+environmental (reconstructed tree has no `SHA256SUMS`, no `vmlinux`, no
+`checks/vulns` checkout) and unchanged from v3.
 
 ## How to run
 

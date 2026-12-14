@@ -187,6 +187,15 @@ def main():
             elif cat == "boot-filesystem":
                 sym = subj; got = cfg.get(sym)
                 verdict(c, "PASS" if got in ("y", "m") else "FAIL", f"{sym}={got or 'not set'}")
+            elif cat == "requirement":
+                # Unlike kernel-config (which can only ever have seen symbols
+                # the build enabled) this must FAIL when the symbol was
+                # dropped from .config -- that is the whole point, issue #1.
+                sym = subj
+                if sym in cfg: ev = cfg[sym]
+                elif sym in notset: ev = "not set"
+                else: ev = "absent (no line in config)"
+                verdict(c, "PASS" if ev in ("y", "m") else "FAIL", f"{sym}={ev}")
             elif cat == "cve-live":
                 t = c["title"]
                 if t.startswith("CISA KEV feed is reachable"):
